@@ -10268,7 +10268,10 @@ class AppLocalizationsZh extends AppLocalizations {
   String get periodTracking => '月经周期追踪';
 
   @override
-  String get periodTrackingHint => 'Opt in to cycle logging; otherwise it stays out of your way.';
+  String get periodTrackingHint => '周期记录为可选功能；不启用就不会显示或打扰你。';
+
+  @override
+  String get periodSlowDownHint => '如果你觉得有需要，可以选择强度较低的训练。';
 
   @override
   String get periodLogTitle => '月经记录';
@@ -10540,7 +10543,7 @@ class AppLocalizationsZh extends AppLocalizations {
   String get healthLinkWritePeriodsHint => '将 Jesselicious 的经期记录发送到 Health Connect。';
 
   @override
-  String get periodHealthPermissionDenied => 'Health Connect permission was not granted.';
+  String get periodHealthPermissionDenied => '尚未授予 Health Connect 权限。';
 
   @override
   String get healthPeriodSources => 'Jesselicious 记录 · Health Connect';
@@ -19146,6 +19149,12 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
   String get periodTracking => '月經週期追蹤';
 
   @override
+  String get periodTrackingHint => '週期記錄為選用功能；未啟用時不會顯示或打擾你。';
+
+  @override
+  String get periodSlowDownHint => '如果你覺得有需要，可以選擇強度較低的訓練。';
+
+  @override
   String get periodLogTitle => '月經記錄';
 
   @override
@@ -19413,6 +19422,9 @@ class AppLocalizationsZhHant extends AppLocalizationsZh {
 
   @override
   String get healthLinkWritePeriodsHint => '將 Jesselicious 的經期記錄傳送到 Health Connect。';
+
+  @override
+  String get periodHealthPermissionDenied => '尚未授予 Health Connect 權限。';
 
   @override
   String get healthPeriodSources => 'Jesselicious 記錄 · Health Connect';

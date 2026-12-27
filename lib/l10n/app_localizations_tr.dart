@@ -10610,7 +10610,10 @@ class AppLocalizationsTr extends AppLocalizations {
   String get periodTracking => 'Adet döngüsü takibi';
 
   @override
-  String get periodTrackingHint => 'Opt in to cycle logging; otherwise it stays out of your way.';
+  String get periodTrackingHint => 'Döngü kaydı isteğe bağlıdır; etkinleştirmezseniz görünmez.';
+
+  @override
+  String get periodSlowDownHint => 'İhtiyaç duyarsan daha hafif bir antrenman yapmayı düşünebilirsin.';
 
   @override
   String get periodLogTitle => 'Adet kayıtları';
@@ -10889,7 +10892,7 @@ class AppLocalizationsTr extends AppLocalizations {
   String get healthLinkWritePeriodsHint => 'Jesselicious adet kayıtlarını Health Connect\'e gönderin.';
 
   @override
-  String get periodHealthPermissionDenied => 'Health Connect permission was not granted.';
+  String get periodHealthPermissionDenied => 'Health Connect izni verilmedi.';
 
   @override
   String get healthPeriodSources => 'Jesselicious kaydı · Health Connect';

@@ -327,6 +327,7 @@ class FitState extends FitCore
     showRecommended = data['showRecs'] as bool? ?? true;
     showWeekStats = data['showWeek'] as bool? ?? true;
     showRoutineRow = data['showRoutineRow'] as bool? ?? true;
+    showPeriodCard = data['showPeriodCard'] as bool? ?? true;
     homeOrder = [...((data['homeOrder'] as List?) ?? const []).whereType<String>()];
     customGear = [...((data['customGear'] as List?) ?? const []).whereType<String>()];
     levelHints = data['levelHints'] as bool? ?? true;
@@ -659,6 +660,7 @@ class FitState extends FitCore
         'showRecs': showRecommended,
         'showWeek': showWeekStats,
         'showRoutineRow': showRoutineRow,
+        if (!showPeriodCard) 'showPeriodCard': false,
         if (homeOrder.isNotEmpty) 'homeOrder': homeOrder,
         if (customGear.isNotEmpty) 'customGear': customGear,
         'levelHints': levelHints,

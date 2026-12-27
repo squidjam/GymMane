@@ -10603,7 +10603,10 @@ class AppLocalizationsBn extends AppLocalizations {
   String get periodTracking => 'মাসিক চক্র ট্র্যাকিং';
 
   @override
-  String get periodTrackingHint => 'Opt in to cycle logging; otherwise it stays out of your way.';
+  String get periodTrackingHint => 'ঋতুচক্রের নথি রাখতে চাইলে চালু করুন; না হলে এটি আপনাকে বিরক্ত করবে না।';
+
+  @override
+  String get periodSlowDownHint => 'প্রয়োজন হলে হালকা ব্যায়াম করার কথা ভাবুন।';
 
   @override
   String get periodLogTitle => 'মাসিকের লগ';
@@ -10880,7 +10883,7 @@ class AppLocalizationsBn extends AppLocalizations {
   String get healthLinkWritePeriodsHint => 'Jesselicious-এর পিরিয়ড রেকর্ড Health Connect-এ পাঠান।';
 
   @override
-  String get periodHealthPermissionDenied => 'Health Connect permission was not granted.';
+  String get periodHealthPermissionDenied => 'Health Connect-এর অনুমতি দেওয়া হয়নি।';
 
   @override
   String get healthPeriodSources => 'Jesselicious লগ · Health Connect';

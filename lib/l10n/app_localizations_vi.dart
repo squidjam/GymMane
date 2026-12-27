@@ -10466,7 +10466,11 @@ class AppLocalizationsVi extends AppLocalizations {
   String get periodTracking => 'Theo dõi chu kỳ kinh nguyệt';
 
   @override
-  String get periodTrackingHint => 'Opt in to cycle logging; otherwise it stays out of your way.';
+  String get periodTrackingHint =>
+      'Bật ghi chép chu kỳ nếu bạn muốn; nếu không, tính năng sẽ không làm phiền bạn.';
+
+  @override
+  String get periodSlowDownHint => 'Nếu cần, hãy cân nhắc một buổi tập nhẹ nhàng hơn.';
 
   @override
   String get periodLogTitle => 'Nhật ký kinh nguyệt';
@@ -10746,7 +10750,7 @@ class AppLocalizationsVi extends AppLocalizations {
   String get healthLinkWritePeriodsHint => 'Gửi dữ liệu kỳ kinh của Jesselicious đến Health Connect.';
 
   @override
-  String get periodHealthPermissionDenied => 'Health Connect permission was not granted.';
+  String get periodHealthPermissionDenied => 'Chưa được cấp quyền Health Connect.';
 
   @override
   String get healthPeriodSources => 'Nhật ký Jesselicious · Health Connect';

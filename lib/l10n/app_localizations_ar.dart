@@ -10700,7 +10700,10 @@ class AppLocalizationsAr extends AppLocalizations {
   String get periodTracking => 'تتبع الدورة الشهرية';
 
   @override
-  String get periodTrackingHint => 'Opt in to cycle logging; otherwise it stays out of your way.';
+  String get periodTrackingHint => 'التسجيل اختياري؛ سيبقى خارج طريقك ما لم تفعّله.';
+
+  @override
+  String get periodSlowDownHint => 'يمكنك اختيار تمرين أخف إذا احتجت لذلك.';
 
   @override
   String get periodLogTitle => 'سجل الدورة الشهرية';
@@ -10975,7 +10978,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get healthLinkWritePeriodsHint => 'إرسال سجلات الدورة من Jesselicious إلى Health Connect.';
 
   @override
-  String get periodHealthPermissionDenied => 'Health Connect permission was not granted.';
+  String get periodHealthPermissionDenied => 'لم يتم منح إذن Health Connect.';
 
   @override
   String get healthPeriodSources => 'سجل Jesselicious · Health Connect';

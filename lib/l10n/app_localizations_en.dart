@@ -10589,6 +10589,9 @@ class AppLocalizationsEn extends AppLocalizations {
   String get periodTrackingHint => 'Opt in to cycle logging; otherwise it stays out of your way.';
 
   @override
+  String get periodSlowDownHint => 'Consider an easier session if you need it.';
+
+  @override
   String get periodLogTitle => 'Period log';
 
   @override
