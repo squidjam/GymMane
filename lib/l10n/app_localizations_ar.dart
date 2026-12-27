@@ -10695,4 +10695,306 @@ class AppLocalizationsAr extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get periodTracking => 'تتبع الدورة الشهرية';
+
+  @override
+  String get periodTrackingHint => 'Opt in to cycle logging; otherwise it stays out of your way.';
+
+  @override
+  String get periodLogTitle => 'سجل الدورة الشهرية';
+
+  @override
+  String get periodEstimateDisclaimer => 'هذه تقديرات تقويمية فقط، وليست وسيلة لمنع الحمل أو نصيحة طبية.';
+
+  @override
+  String get periodCalendarIntro => 'اختر يومًا لتسجيل الدورة والتفاصيل اليومية الاختيارية.';
+
+  @override
+  String get periodLegendLogged => 'دورة مسجلة';
+
+  @override
+  String get periodLegendProjected => 'دورة متوقعة';
+
+  @override
+  String get periodLegendFertile => 'نافذة خصوبة تقديرية';
+
+  @override
+  String get periodLegendDetails => 'تفاصيل اليوم مسجلة';
+
+  @override
+  String get periodShowPeriodForecast => 'إظهار الدورة المتوقعة';
+
+  @override
+  String get periodShowFertilityForecast => 'إظهار نافذة الخصوبة التقديرية';
+
+  @override
+  String get periodForecastNeedsHistory =>
+      'لا يوجد تقدير شخصي بعد. سجّل بدايتي دورتين ونهايتي فترتين مكتملتين على الأقل.';
+
+  @override
+  String get periodNextExpected => 'موعد الدورة التالية التقديري';
+
+  @override
+  String get periodEstimatedPhase => 'المرحلة التقديرية لهذا اليوم';
+
+  @override
+  String get periodLearnPhases => 'تعرّف على المراحل';
+
+  @override
+  String get periodPhasesTitle => 'مراحل الدورة';
+
+  @override
+  String get periodPhasesIntro => 'هذا دليل عام فقط؛ يختلف توقيت المراحل بين الأشخاص والدورات.';
+
+  @override
+  String get periodPhaseMenstrual => 'مرحلة الحيض';
+
+  @override
+  String get periodPhaseFollicular => 'المرحلة الجُريبية';
+
+  @override
+  String get periodPhaseOvulatory => 'مرحلة الإباضة';
+
+  @override
+  String get periodPhaseLuteal => 'المرحلة الأصفَرية';
+
+  @override
+  String get periodPhaseMenstrualInfo => 'تنسلخ بطانة الرحم أثناء نزف الحيض.';
+
+  @override
+  String get periodPhaseFollicularInfo => 'تنمو الجريبات وقد تتكوّن بطانة الرحم من جديد.';
+
+  @override
+  String get periodPhaseOvulatoryInfo => 'قد تحدث الإباضة قرب هذه المرحلة؛ لا يؤكدها تقدير التقويم.';
+
+  @override
+  String get periodPhaseLutealInfo => 'تلي هذه المرحلة الإباضة، وقد تختلف مدتها وأعراضها.';
+
+  @override
+  String get periodPhaseCaveat =>
+      'هذه المعلومات للتثقيف وليست تشخيصًا أو وسيلة لتحديد الخصوبة. استشر مختصًا صحيًا بشأن مخاوفك.';
+
+  @override
+  String get periodSelectedDay => 'اليوم المحدد';
+
+  @override
+  String get periodEndOnSelectedDay => 'تحديد انتهاء الدورة في هذا اليوم';
+
+  @override
+  String get periodStartOnSelectedDay => 'تحديد بدء الدورة في هذا اليوم';
+
+  @override
+  String get periodAlreadyRecorded => 'هذا اليوم ضمن دورة مسجلة بالفعل.';
+
+  @override
+  String get periodDailyDetailsTitle => 'التفاصيل اليومية';
+
+  @override
+  String get periodFromHealthConnect => 'من Health Connect';
+
+  @override
+  String get periodFlow => 'التدفق';
+
+  @override
+  String get periodFlowIntensity => 'شدة التدفق';
+
+  @override
+  String get periodFlowSpotting => 'تبقيع';
+
+  @override
+  String get periodFlowLight => 'خفيف';
+
+  @override
+  String get periodFlowMedium => 'متوسط';
+
+  @override
+  String get periodFlowHeavy => 'غزير';
+
+  @override
+  String get periodClots => 'ملاحظة خثرات';
+
+  @override
+  String get periodClotsNone => 'لا يوجد';
+
+  @override
+  String get periodClotsSmall => 'صغيرة';
+
+  @override
+  String get periodClotsMedium => 'متوسطة';
+
+  @override
+  String get periodClotsLarge => 'كبيرة';
+
+  @override
+  String get periodPainLevel => 'الألم أو التقلصات (٠–١٠)';
+
+  @override
+  String get periodNone => 'لا شيء';
+
+  @override
+  String get periodSymptoms => 'الأعراض';
+
+  @override
+  String get periodCervicalMucus => 'مخاط عنق الرحم';
+
+  @override
+  String get periodMucusDry => 'جاف';
+
+  @override
+  String get periodMucusSticky => 'لزج';
+
+  @override
+  String get periodMucusCreamy => 'كريمي';
+
+  @override
+  String get periodMucusWatery => 'مائي';
+
+  @override
+  String get periodMucusEggWhite => 'مثل بياض البيض';
+
+  @override
+  String get periodProduct => 'منتج الدورة';
+
+  @override
+  String get periodProductPad => 'فوطة صحية';
+
+  @override
+  String get periodProductTampon => 'سدادة قطنية';
+
+  @override
+  String get periodProductCup => 'كأس الدورة';
+
+  @override
+  String get periodProductDisc => 'قرص الدورة';
+
+  @override
+  String get periodProductOther => 'أخرى';
+
+  @override
+  String get periodCheckProduct => 'فحص المنتج';
+
+  @override
+  String get periodChangeProduct => 'تغيير / إفراغ';
+
+  @override
+  String get periodProductChecked => 'تم الفحص';
+
+  @override
+  String get periodProductChanged => 'تم التغيير أو الإفراغ';
+
+  @override
+  String get periodPrivateNotes => 'ملاحظات';
+
+  @override
+  String get periodHealthConnectHint =>
+      'عند التفعيل، يمكن مزامنة سجلات التدفق ومخاط عنق الرحم المدعومة مع Health Connect. تبقى الملاحظات والتفاصيل الأخرى في Jesselicious.';
+
+  @override
+  String get periodOptional => 'اختياري';
+
+  @override
+  String get periodNotRecorded => 'غير مسجل';
+
+  @override
+  String get periodDaySaved => 'تم حفظ التفاصيل اليومية.';
+
+  @override
+  String get periodCycleDetails => 'تفاصيل الدورة';
+
+  @override
+  String get periodCycleNotes => 'ملاحظات الدورة';
+
+  @override
+  String get periodCycleLength => 'طول الدورة';
+
+  @override
+  String periodDays(int days) {
+    return '$days يوم';
+  }
+
+  @override
+  String get periodCycleRecord => 'سجل الدورة';
+
+  @override
+  String get periodStarted => 'بدأت';
+
+  @override
+  String get periodEnded => 'انتهت';
+
+  @override
+  String get periodEditCycle => 'تعديل تفاصيل الدورة';
+
+  @override
+  String get periodSymptomCramps => 'تقلصات';
+
+  @override
+  String get periodSymptomBloating => 'انتفاخ';
+
+  @override
+  String get periodSymptomHeadache => 'صداع';
+
+  @override
+  String get periodSymptomFatigue => 'إرهاق';
+
+  @override
+  String get periodSymptomLowMood => 'انخفاض المزاج';
+
+  @override
+  String get periodSymptomNausea => 'غثيان';
+
+  @override
+  String get periodSymptomBackPain => 'ألم الظهر';
+
+  @override
+  String get periodSymptomBreastTenderness => 'ألم الثدي';
+
+  @override
+  String get periodSymptomDiarrhea => 'إسهال';
+
+  @override
+  String get periodSymptomCravings => 'اشتهاء الطعام';
+
+  @override
+  String get periodSymptomInsomnia => 'صعوبة النوم';
+
+  @override
+  String get periodSymptomDizziness => 'دوخة';
+
+  @override
+  String get healthLinkReadPeriods => 'قراءة سجلات الدورة';
+
+  @override
+  String get healthLinkReadPeriodsHint => 'استيراد الدورات المسجلة في تطبيقاتك الصحية الأخرى.';
+
+  @override
+  String get healthLinkWritePeriods => 'مشاركة الدورات مع Health Connect';
+
+  @override
+  String get healthLinkWritePeriodsHint => 'إرسال سجلات الدورة من Jesselicious إلى Health Connect.';
+
+  @override
+  String get periodHealthPermissionDenied => 'Health Connect permission was not granted.';
+
+  @override
+  String get healthPeriodSources => 'سجل Jesselicious · Health Connect';
+
+  @override
+  String get periodMarkOngoing => 'تحديد الدورة على أنها مستمرة';
+
+  @override
+  String get periodAverageCycle => 'متوسط طول الدورة';
+
+  @override
+  String get periodOptionalDetails => 'تفاصيل اختيارية';
+
+  @override
+  String get periodOngoing => 'مستمرة';
+
+  @override
+  String get periodAddEntry => 'إضافة سجل جديد';
+
+  @override
+  String get periodAlreadyStarted => 'سُجّل بدء دورة في هذا اليوم بالفعل.';
 }

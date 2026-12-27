@@ -10510,4 +10510,311 @@ class AppLocalizationsFa extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get periodTracking => 'پیگیری چرخهٔ قاعدگی';
+
+  @override
+  String get periodTrackingHint => 'Opt in to cycle logging; otherwise it stays out of your way.';
+
+  @override
+  String get periodLogTitle => 'ثبت‌های قاعدگی';
+
+  @override
+  String get periodEstimateDisclaimer =>
+      'این‌ها فقط برآوردهای تقویمی‌اند و روش پیشگیری از بارداری یا توصیهٔ پزشکی نیستند.';
+
+  @override
+  String get periodCalendarIntro => 'برای ثبت دوره و جزئیات روزانه اختیاری، یک روز را انتخاب کنید.';
+
+  @override
+  String get periodLegendLogged => 'دوره ثبت‌شده';
+
+  @override
+  String get periodLegendProjected => 'دوره پیش‌بینی‌شده';
+
+  @override
+  String get periodLegendFertile => 'بازه باروری تخمینی';
+
+  @override
+  String get periodLegendDetails => 'جزئیات روز ثبت شده';
+
+  @override
+  String get periodShowPeriodForecast => 'نمایش دوره پیش‌بینی‌شده';
+
+  @override
+  String get periodShowFertilityForecast => 'نمایش بازه باروری تخمینی';
+
+  @override
+  String get periodForecastNeedsHistory =>
+      'هنوز تخمین شخصی ندارید. دست‌کم دو شروع چرخه و دو دوره کامل را ثبت کنید.';
+
+  @override
+  String get periodNextExpected => 'دوره بعدی تخمینی';
+
+  @override
+  String get periodEstimatedPhase => 'مرحله تخمینی برای این روز';
+
+  @override
+  String get periodLearnPhases => 'آشنایی با مرحله‌ها';
+
+  @override
+  String get periodPhasesTitle => 'مرحله‌های چرخه';
+
+  @override
+  String get periodPhasesIntro =>
+      'این فقط یک راهنمای کلی است. زمان‌بندی مرحله‌ها در افراد و چرخه‌ها متفاوت است.';
+
+  @override
+  String get periodPhaseMenstrual => 'مرحله قاعدگی';
+
+  @override
+  String get periodPhaseFollicular => 'مرحله فولیکولی';
+
+  @override
+  String get periodPhaseOvulatory => 'مرحله تخمک‌گذاری';
+
+  @override
+  String get periodPhaseLuteal => 'مرحله لوتئال';
+
+  @override
+  String get periodPhaseMenstrualInfo => 'در خون‌ریزی قاعدگی، پوشش داخلی رحم ریزش می‌کند.';
+
+  @override
+  String get periodPhaseFollicularInfo =>
+      'فولیکول‌ها رشد می‌کنند و پوشش داخلی رحم ممکن است دوباره شکل بگیرد.';
+
+  @override
+  String get periodPhaseOvulatoryInfo =>
+      'تخمک‌گذاری ممکن است نزدیک این مرحله رخ دهد؛ تخمین تقویمی آن را تأیید نمی‌کند.';
+
+  @override
+  String get periodPhaseLutealInfo =>
+      'این مرحله پس از تخمک‌گذاری می‌آید؛ طول و نشانه‌های آن می‌تواند متفاوت باشد.';
+
+  @override
+  String get periodPhaseCaveat =>
+      'این توضیحات آموزشی هستند، نه تشخیص یا راهی برای تعیین باروری. درباره نگرانی‌های سلامت با متخصص مشورت کنید.';
+
+  @override
+  String get periodSelectedDay => 'روز انتخاب‌شده';
+
+  @override
+  String get periodEndOnSelectedDay => 'پایان دوره را برای این روز ثبت کنید';
+
+  @override
+  String get periodStartOnSelectedDay => 'شروع دوره را برای این روز ثبت کنید';
+
+  @override
+  String get periodAlreadyRecorded => 'این روز در یک دوره ثبت‌شده قرار دارد.';
+
+  @override
+  String get periodDailyDetailsTitle => 'جزئیات روزانه';
+
+  @override
+  String get periodFromHealthConnect => 'از Health Connect';
+
+  @override
+  String get periodFlow => 'جریان خون‌ریزی';
+
+  @override
+  String get periodFlowIntensity => 'شدت جریان خون‌ریزی';
+
+  @override
+  String get periodFlowSpotting => 'لکه‌بینی';
+
+  @override
+  String get periodFlowLight => 'کم';
+
+  @override
+  String get periodFlowMedium => 'متوسط';
+
+  @override
+  String get periodFlowHeavy => 'زیاد';
+
+  @override
+  String get periodClots => 'مشاهده لخته خون';
+
+  @override
+  String get periodClotsNone => 'هیچ‌کدام';
+
+  @override
+  String get periodClotsSmall => 'کوچک';
+
+  @override
+  String get periodClotsMedium => 'متوسط';
+
+  @override
+  String get periodClotsLarge => 'بزرگ';
+
+  @override
+  String get periodPainLevel => 'درد یا گرفتگی (۰–۱۰)';
+
+  @override
+  String get periodNone => 'هیچ‌کدام';
+
+  @override
+  String get periodSymptoms => 'علائم';
+
+  @override
+  String get periodCervicalMucus => 'مخاط دهانه رحم';
+
+  @override
+  String get periodMucusDry => 'خشک';
+
+  @override
+  String get periodMucusSticky => 'چسبناک';
+
+  @override
+  String get periodMucusCreamy => 'کِرِمی';
+
+  @override
+  String get periodMucusWatery => 'آبکی';
+
+  @override
+  String get periodMucusEggWhite => 'مانند سفیده تخم‌مرغ';
+
+  @override
+  String get periodProduct => 'محصول قاعدگی';
+
+  @override
+  String get periodProductPad => 'نوار بهداشتی';
+
+  @override
+  String get periodProductTampon => 'تامپون';
+
+  @override
+  String get periodProductCup => 'کاپ قاعدگی';
+
+  @override
+  String get periodProductDisc => 'دیسک قاعدگی';
+
+  @override
+  String get periodProductOther => 'سایر';
+
+  @override
+  String get periodCheckProduct => 'بررسی محصول';
+
+  @override
+  String get periodChangeProduct => 'تعویض / خالی‌کردن';
+
+  @override
+  String get periodProductChecked => 'بررسی شد';
+
+  @override
+  String get periodProductChanged => 'تعویض یا خالی شد';
+
+  @override
+  String get periodPrivateNotes => 'یادداشت‌ها';
+
+  @override
+  String get periodHealthConnectHint =>
+      'در صورت فعال‌بودن، سوابق پشتیبانی‌شده جریان خون‌ریزی و مخاط دهانه رحم با Health Connect همگام می‌شوند. یادداشت‌ها و جزئیات دیگر در Jesselicious می‌مانند.';
+
+  @override
+  String get periodOptional => 'اختیاری';
+
+  @override
+  String get periodNotRecorded => 'ثبت‌نشده';
+
+  @override
+  String get periodDaySaved => 'جزئیات روزانه ذخیره شد.';
+
+  @override
+  String get periodCycleDetails => 'جزئیات چرخه';
+
+  @override
+  String get periodCycleNotes => 'یادداشت‌های چرخه';
+
+  @override
+  String get periodCycleLength => 'طول چرخه';
+
+  @override
+  String periodDays(int days) {
+    return '$days روز';
+  }
+
+  @override
+  String get periodCycleRecord => 'سابقه دوره';
+
+  @override
+  String get periodStarted => 'شروع';
+
+  @override
+  String get periodEnded => 'پایان';
+
+  @override
+  String get periodEditCycle => 'ویرایش جزئیات چرخه';
+
+  @override
+  String get periodSymptomCramps => 'گرفتگی عضلانی';
+
+  @override
+  String get periodSymptomBloating => 'نفخ';
+
+  @override
+  String get periodSymptomHeadache => 'سردرد';
+
+  @override
+  String get periodSymptomFatigue => 'خستگی';
+
+  @override
+  String get periodSymptomLowMood => 'خلق پایین';
+
+  @override
+  String get periodSymptomNausea => 'حالت تهوع';
+
+  @override
+  String get periodSymptomBackPain => 'کمردرد';
+
+  @override
+  String get periodSymptomBreastTenderness => 'حساسیت سینه';
+
+  @override
+  String get periodSymptomDiarrhea => 'اسهال';
+
+  @override
+  String get periodSymptomCravings => 'میل شدید به غذا';
+
+  @override
+  String get periodSymptomInsomnia => 'اختلال خواب';
+
+  @override
+  String get periodSymptomDizziness => 'سرگیجه';
+
+  @override
+  String get healthLinkReadPeriods => 'خواندن سوابق قاعدگی';
+
+  @override
+  String get healthLinkReadPeriodsHint => 'دوره‌های ثبت‌شده در برنامه‌های سلامت دیگر را وارد کنید.';
+
+  @override
+  String get healthLinkWritePeriods => 'هم‌رسانی دوره‌ها با Health Connect';
+
+  @override
+  String get healthLinkWritePeriodsHint => 'سوابق قاعدگی Jesselicious را به Health Connect بفرستید.';
+
+  @override
+  String get periodHealthPermissionDenied => 'Health Connect permission was not granted.';
+
+  @override
+  String get healthPeriodSources => 'ثبت Jesselicious · Health Connect';
+
+  @override
+  String get periodMarkOngoing => 'علامت‌گذاری به‌عنوان قاعدگی جاری';
+
+  @override
+  String get periodAverageCycle => 'میانگین طول چرخه';
+
+  @override
+  String get periodOptionalDetails => 'جزئیات اختیاری';
+
+  @override
+  String get periodOngoing => 'در حال انجام';
+
+  @override
+  String get periodAddEntry => 'افزودن ثبت جدید';
+
+  @override
+  String get periodAlreadyStarted => 'شروع یک دوره برای این روز از قبل ثبت شده است.';
 }

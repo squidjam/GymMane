@@ -10819,4 +10819,311 @@ class AppLocalizationsPl extends AppLocalizations {
     );
     return '$_temp0';
   }
+
+  @override
+  String get periodTracking => 'Śledzenie cyklu miesiączkowego';
+
+  @override
+  String get periodTrackingHint => 'Opt in to cycle logging; otherwise it stays out of your way.';
+
+  @override
+  String get periodLogTitle => 'Wpisy dotyczące miesiączki';
+
+  @override
+  String get periodEstimateDisclaimer =>
+      'To tylko szacunki kalendarzowe, a nie antykoncepcja ani porada medyczna.';
+
+  @override
+  String get periodCalendarIntro => 'Wybierz dzień, aby zapisać miesiączkę i opcjonalne szczegóły dnia.';
+
+  @override
+  String get periodLegendLogged => 'Zapisana miesiączka';
+
+  @override
+  String get periodLegendProjected => 'Przewidywana miesiączka';
+
+  @override
+  String get periodLegendFertile => 'Szacowane okno płodności';
+
+  @override
+  String get periodLegendDetails => 'Zapisano szczegóły dnia';
+
+  @override
+  String get periodShowPeriodForecast => 'Pokaż przewidywaną miesiączkę';
+
+  @override
+  String get periodShowFertilityForecast => 'Pokaż szacowane okno płodności';
+
+  @override
+  String get periodForecastNeedsHistory =>
+      'Brak osobistego szacunku. Zapisz co najmniej dwa początki cyklu i dwie zakończone miesiączki.';
+
+  @override
+  String get periodNextExpected => 'Szacowana następna miesiączka';
+
+  @override
+  String get periodEstimatedPhase => 'Szacowana faza w tym dniu';
+
+  @override
+  String get periodLearnPhases => 'Poznaj fazy cyklu';
+
+  @override
+  String get periodPhasesTitle => 'Fazy cyklu';
+
+  @override
+  String get periodPhasesIntro =>
+      'To tylko ogólne wskazówki. Czas trwania faz różni się u poszczególnych osób i w cyklach.';
+
+  @override
+  String get periodPhaseMenstrual => 'Faza menstruacyjna';
+
+  @override
+  String get periodPhaseFollicular => 'Faza folikularna';
+
+  @override
+  String get periodPhaseOvulatory => 'Faza owulacyjna';
+
+  @override
+  String get periodPhaseLuteal => 'Faza lutealna';
+
+  @override
+  String get periodPhaseMenstrualInfo =>
+      'Podczas krwawienia menstruacyjnego złuszcza się błona śluzowa macicy.';
+
+  @override
+  String get periodPhaseFollicularInfo =>
+      'Pęcherzyki dojrzewają, a błona śluzowa macicy może ponownie narastać.';
+
+  @override
+  String get periodPhaseOvulatoryInfo =>
+      'Owulacja może wystąpić w pobliżu tej fazy; kalendarzowy szacunek nie może jej potwierdzić.';
+
+  @override
+  String get periodPhaseLutealInfo => 'Ta faza następuje po owulacji; jej długość i objawy mogą się różnić.';
+
+  @override
+  String get periodPhaseCaveat =>
+      'Te opisy mają charakter edukacyjny, nie są diagnozą ani sposobem określania płodności. W sprawach zdrowotnych skonsultuj się ze specjalistą.';
+
+  @override
+  String get periodSelectedDay => 'Wybrany dzień';
+
+  @override
+  String get periodEndOnSelectedDay => 'Oznacz koniec miesiączki w tym dniu';
+
+  @override
+  String get periodStartOnSelectedDay => 'Oznacz początek miesiączki w tym dniu';
+
+  @override
+  String get periodAlreadyRecorded => 'Ten dzień należy już do zapisanej miesiączki.';
+
+  @override
+  String get periodDailyDetailsTitle => 'Szczegóły dnia';
+
+  @override
+  String get periodFromHealthConnect => 'Z Health Connect';
+
+  @override
+  String get periodFlow => 'Krwawienie';
+
+  @override
+  String get periodFlowIntensity => 'Intensywność krwawienia';
+
+  @override
+  String get periodFlowSpotting => 'Plamienie';
+
+  @override
+  String get periodFlowLight => 'Lekkie';
+
+  @override
+  String get periodFlowMedium => 'Średnie';
+
+  @override
+  String get periodFlowHeavy => 'Obfite';
+
+  @override
+  String get periodClots => 'Zaobserwowane skrzepy';
+
+  @override
+  String get periodClotsNone => 'Brak';
+
+  @override
+  String get periodClotsSmall => 'Małe';
+
+  @override
+  String get periodClotsMedium => 'Średnie';
+
+  @override
+  String get periodClotsLarge => 'Duże';
+
+  @override
+  String get periodPainLevel => 'Ból lub skurcze (0–10)';
+
+  @override
+  String get periodNone => 'brak';
+
+  @override
+  String get periodSymptoms => 'Objawy';
+
+  @override
+  String get periodCervicalMucus => 'Śluz szyjkowy';
+
+  @override
+  String get periodMucusDry => 'Suchy';
+
+  @override
+  String get periodMucusSticky => 'Lepki';
+
+  @override
+  String get periodMucusCreamy => 'Kremowy';
+
+  @override
+  String get periodMucusWatery => 'Wodnisty';
+
+  @override
+  String get periodMucusEggWhite => 'Jak białko jajka';
+
+  @override
+  String get periodProduct => 'Produkt menstruacyjny';
+
+  @override
+  String get periodProductPad => 'Podpaska';
+
+  @override
+  String get periodProductTampon => 'Tampon';
+
+  @override
+  String get periodProductCup => 'Kubeczek menstruacyjny';
+
+  @override
+  String get periodProductDisc => 'Dysk menstruacyjny';
+
+  @override
+  String get periodProductOther => 'Inny';
+
+  @override
+  String get periodCheckProduct => 'Sprawdź produkt';
+
+  @override
+  String get periodChangeProduct => 'Wymień / opróżnij';
+
+  @override
+  String get periodProductChecked => 'Sprawdzono';
+
+  @override
+  String get periodProductChanged => 'Wymieniono lub opróżniono';
+
+  @override
+  String get periodPrivateNotes => 'Notatki';
+
+  @override
+  String get periodHealthConnectHint =>
+      'Po włączeniu obsługiwane dane o krwawieniu i śluzie szyjkowym mogą być synchronizowane z Health Connect. Notatki i inne szczegóły pozostają w Jesselicious.';
+
+  @override
+  String get periodOptional => 'Opcjonalnie';
+
+  @override
+  String get periodNotRecorded => 'Nie zapisano';
+
+  @override
+  String get periodDaySaved => 'Zapisano szczegóły dnia.';
+
+  @override
+  String get periodCycleDetails => 'Szczegóły cyklu';
+
+  @override
+  String get periodCycleNotes => 'Notatki o cyklu';
+
+  @override
+  String get periodCycleLength => 'Długość cyklu';
+
+  @override
+  String periodDays(int days) {
+    return '$days dni';
+  }
+
+  @override
+  String get periodCycleRecord => 'Zapis miesiączki';
+
+  @override
+  String get periodStarted => 'Początek';
+
+  @override
+  String get periodEnded => 'Koniec';
+
+  @override
+  String get periodEditCycle => 'Edytuj szczegóły cyklu';
+
+  @override
+  String get periodSymptomCramps => 'Skurcze';
+
+  @override
+  String get periodSymptomBloating => 'Wzdęcia';
+
+  @override
+  String get periodSymptomHeadache => 'Ból głowy';
+
+  @override
+  String get periodSymptomFatigue => 'Zmęczenie';
+
+  @override
+  String get periodSymptomLowMood => 'Obniżony nastrój';
+
+  @override
+  String get periodSymptomNausea => 'Nudności';
+
+  @override
+  String get periodSymptomBackPain => 'Ból pleców';
+
+  @override
+  String get periodSymptomBreastTenderness => 'Tkliwość piersi';
+
+  @override
+  String get periodSymptomDiarrhea => 'Biegunka';
+
+  @override
+  String get periodSymptomCravings => 'Zachcianki';
+
+  @override
+  String get periodSymptomInsomnia => 'Trudności ze snem';
+
+  @override
+  String get periodSymptomDizziness => 'Zawroty głowy';
+
+  @override
+  String get healthLinkReadPeriods => 'Odczytuj dane menstruacyjne';
+
+  @override
+  String get healthLinkReadPeriodsHint => 'Importuj miesiączki zapisane przez inne aplikacje zdrowotne.';
+
+  @override
+  String get healthLinkWritePeriods => 'Udostępniaj miesiączki w Health Connect';
+
+  @override
+  String get healthLinkWritePeriodsHint => 'Wysyłaj zapisy miesiączek z Jesselicious do Health Connect.';
+
+  @override
+  String get periodHealthPermissionDenied => 'Health Connect permission was not granted.';
+
+  @override
+  String get healthPeriodSources => 'Dziennik Jesselicious · Health Connect';
+
+  @override
+  String get periodMarkOngoing => 'Oznacz jako trwającą miesiączkę';
+
+  @override
+  String get periodAverageCycle => 'Średnia długość cyklu';
+
+  @override
+  String get periodOptionalDetails => 'Szczegóły opcjonalne';
+
+  @override
+  String get periodOngoing => 'W trakcie';
+
+  @override
+  String get periodAddEntry => 'Dodaj wpis';
+
+  @override
+  String get periodAlreadyStarted => 'Początek miesiączki w tym dniu jest już zapisany.';
 }
