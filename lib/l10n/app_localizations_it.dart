@@ -10643,659 +10643,106 @@ class AppLocalizationsIt extends AppLocalizations {
   }
 
   @override
-  String get periodTracking => 'Monitoraggio del ciclo mestruale';
+  String get periodTracking => 'Period tracking';
 
   @override
-  String get periodTrackingHint =>
-      'La registrazione del ciclo è facoltativa; se non la attivi, non ti disturberà.';
+  String get periodTrackingHint => 'Opt in to log period start and end dates.';
 
   @override
-  String get periodSlowDownHint => 'Se ne senti il bisogno, valuta una sessione più leggera.';
+  String get periodSettingsOpenCalendar => 'Open period calendar';
 
   @override
-  String get periodLogTitle => 'Diario del ciclo mestruale';
-
-  @override
-  String get periodEstimateDisclaimer =>
-      'Solo stime di calendario. Non sono un metodo contraccettivo né un consiglio medico.';
+  String get periodLogTitle => 'Period log';
 
   @override
   String get periodCalendarIntro =>
-      'Scegli un giorno per registrare il ciclo e i dettagli quotidiani facoltativi.';
+      'Log period start and end dates. Dates imported from Health Connect are read-only.';
 
   @override
-  String get periodLegendLogged => 'Ciclo registrato';
+  String get periodLegendLogged => 'Logged period';
 
   @override
-  String get periodLegendProjected => 'Ciclo previsto';
+  String get periodSelectedDay => 'Selected day';
 
   @override
-  String get periodLegendFertile => 'Finestra fertile stimata';
+  String get periodEndOnSelectedDay => 'Mark period ended on this day';
 
   @override
-  String get periodLegendDetails => 'Dettagli del giorno registrati';
+  String get periodStartOnSelectedDay => 'Mark period started on this day';
 
   @override
-  String get periodShowPeriodForecast => 'Mostra il ciclo previsto';
+  String get periodAlreadyRecorded => 'This day is already within a recorded period.';
 
   @override
-  String get periodShowFertilityForecast => 'Mostra la finestra fertile stimata';
+  String get periodFromHealthConnect => 'From Health Connect';
 
   @override
-  String get periodForecastNeedsHistory =>
-      'Non c’è ancora una stima personale. Registra almeno due inizi di ciclo e due cicli completati.';
-
-  @override
-  String get periodNextExpected => 'Prossimo ciclo stimato';
-
-  @override
-  String get periodEstimatedPhase => 'Fase stimata per questo giorno';
-
-  @override
-  String get periodLearnPhases => 'Informazioni sulle fasi';
-
-  @override
-  String get periodPhasesTitle => 'Fasi del ciclo';
-
-  @override
-  String get periodPhasesIntro =>
-      'Solo una guida generale. I tempi delle fasi variano da persona a persona e tra i cicli.';
-
-  @override
-  String get periodPhaseMenstrual => 'Fase mestruale';
-
-  @override
-  String get periodPhaseFollicular => 'Fase follicolare';
-
-  @override
-  String get periodPhaseOvulatory => 'Fase ovulatoria';
-
-  @override
-  String get periodPhaseLuteal => 'Fase luteale';
-
-  @override
-  String get periodPhaseMenstrualInfo =>
-      'Durante il sanguinamento mestruale viene espulso il rivestimento uterino.';
-
-  @override
-  String get periodPhaseFollicularInfo =>
-      'I follicoli si sviluppano e il rivestimento uterino può ricostituirsi.';
-
-  @override
-  String get periodPhaseOvulatoryInfo =>
-      'L’ovulazione può avvenire in questa fase; una stima del calendario non può confermarla.';
-
-  @override
-  String get periodPhaseLutealInfo => 'Questa fase segue l’ovulazione; durata e sintomi possono variare.';
-
-  @override
-  String get periodPhaseCaveat =>
-      'Queste descrizioni sono informative, non una diagnosi né un modo per determinare la fertilità. Rivolgiti a un professionista sanitario per dubbi sulla salute.';
-
-  @override
-  String get periodSelectedDay => 'Giorno selezionato';
-
-  @override
-  String get periodEndOnSelectedDay => 'Segna la fine del ciclo in questo giorno';
-
-  @override
-  String get periodStartOnSelectedDay => 'Segna l’inizio del ciclo in questo giorno';
-
-  @override
-  String get periodAlreadyRecorded => 'Questo giorno è già compreso in un ciclo registrato.';
-
-  @override
-  String get periodDailyDetailsTitle => 'Dettagli giornalieri';
-
-  @override
-  String get periodDailyWellbeing => 'Daily wellbeing';
-
-  @override
-  String get periodDailyWellbeingHint => 'Optional ratings for this day, separate from workout check-ins.';
-
-  @override
-  String get periodFromHealthConnect => 'Da Health Connect';
-
-  @override
-  String get periodFlow => 'Flusso';
-
-  @override
-  String get periodFlowIntensity => 'Intensità del flusso';
-
-  @override
-  String get periodFlowSpotting => 'Perdite leggere';
-
-  @override
-  String get periodFlowLight => 'Leggero';
-
-  @override
-  String get periodFlowMedium => 'Medio';
-
-  @override
-  String get periodFlowHeavy => 'Abbondante';
-
-  @override
-  String get periodClots => 'Coaguli osservati';
-
-  @override
-  String get periodClotsNone => 'Nessuno';
-
-  @override
-  String get periodClotsSmall => 'Piccoli';
-
-  @override
-  String get periodClotsMedium => 'Medi';
-
-  @override
-  String get periodClotsLarge => 'Grandi';
-
-  @override
-  String get periodPainLevel => 'Dolore o crampi (0–10)';
-
-  @override
-  String get periodNone => 'nessuno';
-
-  @override
-  String get periodSymptoms => 'Sintomi';
-
-  @override
-  String get periodCervicalMucus => 'Muco cervicale';
-
-  @override
-  String get periodMucusDry => 'Secco';
-
-  @override
-  String get periodMucusSticky => 'Appiccicoso';
-
-  @override
-  String get periodMucusCreamy => 'Cremoso';
-
-  @override
-  String get periodMucusWatery => 'Acquoso';
-
-  @override
-  String get periodMucusEggWhite => 'Simile all’albume';
-
-  @override
-  String get periodProduct => 'Prodotto mestruale';
-
-  @override
-  String get periodProductPad => 'Assorbente';
-
-  @override
-  String get periodProductTampon => 'Tampone';
-
-  @override
-  String get periodProductCup => 'Coppetta mestruale';
-
-  @override
-  String get periodProductDisc => 'Disco mestruale';
-
-  @override
-  String get periodProductOther => 'Altro';
-
-  @override
-  String get periodProductProfile => 'Product profile';
-
-  @override
-  String get periodProductNoProfileSelected => 'No profile selected';
-
-  @override
-  String get periodProductProfileHistoryHint =>
-      'Reuse a device profile; each event keeps a snapshot so later edits do not change history.';
-
-  @override
-  String get periodProductAddProfile => 'Add profile';
-
-  @override
-  String get periodProductEditProfile => 'Edit profile';
-
-  @override
-  String get periodProductRemoveProfile => 'Remove profile';
-
-  @override
-  String get periodProductRemoveProfileConfirmation =>
-      'This removes the reusable profile only. Saved event snapshots stay in your history.';
-
-  @override
-  String get periodProductProfileName => 'Profile name';
-
-  @override
-  String get periodProductCapacityMl => 'Capacity';
-
-  @override
-  String get periodProductAbsorbency => 'Absorbency';
-
-  @override
-  String get periodProductAbsorbencyLight => 'Light';
-
-  @override
-  String get periodProductAbsorbencyRegular => 'Regular';
-
-  @override
-  String get periodProductAbsorbencySuper => 'Super';
-
-  @override
-  String get periodProductAbsorbencySuperPlus => 'Super plus';
-
-  @override
-  String get periodProductStop => 'Stop using product';
-
-  @override
-  String get periodProductStopped => 'Use stopped';
-
-  @override
-  String get periodProductReadingTitle => 'Log a product reading';
-
-  @override
-  String get periodProductReadingHint =>
-      'This is an observation, not a safety guarantee. Skip the reading if you are unsure.';
-
-  @override
-  String get periodProductCheckReadingTitle => 'Record a check reading';
-
-  @override
-  String get periodProductCheckReadingHint =>
-      'Record what you observed. A check does not restart the current interval.';
-
-  @override
-  String get periodProductChangeReadingTitle => 'Reading before replacement';
-
-  @override
-  String get periodProductChangeReadingHint =>
-      'If known, record the used product before replacing or emptying it. This change starts a fresh interval.';
-
-  @override
-  String get periodProductReadingVolume => 'Observed volume';
-
-  @override
-  String periodProductCapacityHint(int capacity) {
-    return 'Profile capacity: $capacity mL';
-  }
-
-  @override
-  String get periodProductFullness => 'Approximate saturation';
-
-  @override
-  String get periodProductSaveWithoutReading => 'Save without reading';
-
-  @override
-  String periodProductEventVolume(int ml) {
-    return 'Observed $ml mL';
-  }
-
-  @override
-  String periodProductEventFullness(int percent) {
-    return 'Approx. $percent% full';
-  }
-
-  @override
-  String get periodProductRequiredValue => 'Enter a valid value.';
-
-  @override
-  String get periodInsightsTitle => 'Cycle & training patterns';
+  String get periodInsightsTitle => 'Period & workout patterns';
 
   @override
   String get periodInsightsIntro =>
-      'Explore your daily wellbeing and workout check-ins across estimated cycle phases and days.';
-
-  @override
-  String periodInsightsDailyDays(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count unique days',
-      one: '1 unique day',
-      zero: 'no days',
-    );
-    return 'Wellbeing logged: $_temp0';
-  }
-
-  @override
-  String periodInsightsRatedSessions(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count rated sessions',
-      one: '1 rated session',
-      zero: 'no rated sessions',
-    );
-    return 'Workout ratings: $_temp0';
-  }
-
-  @override
-  String get periodInsightsDailySection => 'Daily wellbeing';
-
-  @override
-  String get periodInsightsWorkoutSection => 'Workout sessions';
-
-  @override
-  String get periodInsightsWorkoutEnergy => 'Session energy';
-
-  @override
-  String get periodInsightsWorkoutSleep => 'Session sleep';
-
-  @override
-  String get periodInsightsWorkoutStrain => 'Workout strain';
-
-  @override
-  String get periodInsightsWorkoutFeel => 'Session feel';
-
-  @override
-  String get periodInsightsByPhase => 'By estimated phase';
-
-  @override
-  String get periodInsightsByCycleDay => 'By cycle day';
+      'Compare workout performance on logged period dates with other workout dates.';
 
   @override
   String get periodInsightsNoData =>
-      'Add day-level energy or sleep in the period calendar, or rate a workout, to build your cycle charts.';
+      'Log period dates and workouts to compare performance across your records.';
 
   @override
-  String get periodInsightsNoMetric =>
-      'There are no observations for this measure yet. Choose another measure or add a rating.';
-
-  @override
-  String get periodInsightsNoPhase =>
-      'No phase can be estimated for these records yet. Log a period start to begin a cycle comparison.';
-
-  @override
-  String get periodInsightsNoCycleDays =>
-      'No cycle days can be estimated for these records yet. Log a period start to begin a cycle-day comparison.';
-
-  @override
-  String periodInsightsDailyMetricCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count unique logged days',
-      one: '1 unique logged day',
-    );
-    return 'Based on $_temp0';
-  }
-
-  @override
-  String periodInsightsWorkoutMetricCount(int count) {
-    String _temp0 = intl.Intl.pluralLogic(
-      count,
-      locale: localeName,
-      other: '$count rated workout sessions',
-      one: '1 rated workout session',
-    );
-    return 'Based on $_temp0';
-  }
-
-  @override
-  String get periodInsightsLowSample =>
-      'Early signal only: fewer than three observations. Treat this as a prompt for reflection, not a conclusion.';
-
-  @override
-  String periodInsightsUnassignedPhase(int count) {
-    return '$count observation(s) have no estimated phase because no earlier period start is logged.';
-  }
-
-  @override
-  String periodInsightsUnassignedCycleDay(int count) {
-    return '$count observation(s) have no estimated cycle day because no earlier period start is logged.';
-  }
-
-  @override
-  String get periodInsightsEstimatedNote =>
-      'Cycle phases and cycle days are estimates based on recorded period starts and typical cycle assumptions.';
+  String get periodInsightsNoMetric => 'No observations for this measure yet.';
 
   @override
   String get periodInsightsAssociationNote =>
-      'These are patterns in your records, not evidence that your cycle caused a change in wellbeing or training.';
+      'Patterns are associations, not proof your cycle caused a change. Missing period logs and differences in workout mix can affect comparisons.';
 
   @override
-  String periodInsightsCount(int count) {
-    return 'n = $count';
+  String get healthLinkReadPeriods => 'Read period records';
+
+  @override
+  String get periodHealthPermissionDenied => 'Health Connect permission was not granted.';
+
+  @override
+  String get periodHealthReadOnly =>
+      'Import dates only. GymMane will not write period data to Health Connect.';
+
+  @override
+  String get periodRecentEntries => 'Recent periods';
+
+  @override
+  String get periodNoEntries => 'No period dates logged yet.';
+
+  @override
+  String get periodEntryOngoing => 'No end date recorded';
+
+  @override
+  String periodEntryRange(String start, String end) {
+    return '$start – $end';
   }
 
   @override
-  String periodInsightsPhasePoint(String phase, String mean, int count) {
-    return '$phase: average $mean out of 5 from $count observations';
+  String get periodDeleteEntryBody => 'Remove this period date range? You can add it again later.';
+
+  @override
+  String get periodInsightsOnPeriodDates => 'On logged period dates';
+
+  @override
+  String get periodInsightsOtherDates => 'Other workout dates';
+
+  @override
+  String periodInsightsSessionDays(int sessions, int days) {
+    return '$sessions sessions · $days workout days';
   }
 
   @override
-  String periodInsightsPhasePointEmpty(String phase) {
-    return '$phase: no recorded observations';
+  String get periodInsightsVolume => 'Average lifting volume';
+
+  @override
+  String get periodInsightsSetCount => 'Average working sets';
+
+  @override
+  String get periodInsightsDuration => 'Average session length';
+
+  @override
+  String periodInsightsValue(String value, int count) {
+    return '$value (n=$count)';
   }
-
-  @override
-  String get periodInsightsPhaseScale => 'Average rating on a 1–5 scale · n is the number of observations';
-
-  @override
-  String get periodInsightsCycleDayScale =>
-      'Average rating on a 1–5 scale · observation counts are shown below each bar';
-
-  @override
-  String periodInsightsCycleDayPoint(int day, String mean, int count) {
-    return 'Cycle day $day: average $mean from $count observations';
-  }
-
-  @override
-  String periodInsightsCycleDayLabel(int day) {
-    return 'Day $day';
-  }
-
-  @override
-  String get periodLegendWellbeing => 'Daily wellbeing';
-
-  @override
-  String get periodLegendProduct => 'Product events';
-
-  @override
-  String get periodProductTimerTitle => 'Product check estimate';
-
-  @override
-  String get periodProductTimerNone =>
-      'Log a product change to start an interval. A check alone will not restart the timer.';
-
-  @override
-  String get periodProductTimerStopped => 'Use is stopped. There is no active estimate or reminder.';
-
-  @override
-  String get periodProductTimerInsufficient =>
-      'There is not enough compatible reading history for an estimate. Log more observations or choose a personal fallback interval.';
-
-  @override
-  String periodProductTimerModeled(int count) {
-    return 'Estimate modeled from $count measured intervals.';
-  }
-
-  @override
-  String get periodProductTimerFallback =>
-      'Using your personal fallback interval; this is not based on measured fullness.';
-
-  @override
-  String get periodProductTimerOverdue => 'The estimated check time has passed. This is not a safety alert.';
-
-  @override
-  String periodProductDueAt(String time) {
-    return 'Estimated check time: $time';
-  }
-
-  @override
-  String periodProductCountdown(int hours, int minutes) {
-    return '$hours h $minutes min remaining';
-  }
-
-  @override
-  String get periodProductEstimateCaveat =>
-      'Estimates are uncertain and are not guarantees of product safety. Follow product instructions and your own needs.';
-
-  @override
-  String get periodProductReminderSettings => 'Product check reminders';
-
-  @override
-  String get periodProductReminderHint => 'Optional notifications based on your estimate.';
-
-  @override
-  String get periodProductReminderLead => 'Reminder lead time';
-
-  @override
-  String periodProductLeadMinutes(int minutes) {
-    return '$minutes minutes before';
-  }
-
-  @override
-  String periodProductReminderTarget(int percent) {
-    return 'Personal check target: $percent%';
-  }
-
-  @override
-  String get periodProductReminderFallback => 'Personal interval fallback';
-
-  @override
-  String get periodProductFallbackHint =>
-      'Used only when there is not enough compatible measured history. Choose an interval that fits your product instructions and needs.';
-
-  @override
-  String get periodProductNoFallback => 'Off';
-
-  @override
-  String periodProductFallbackHours(int hours) {
-    return '$hours h after change';
-  }
-
-  @override
-  String get periodProductReminderTitle => 'Product check reminder';
-
-  @override
-  String get periodProductReminderBody =>
-      'Your personal estimate suggests checking your product now. This is not a safety guarantee.';
-
-  @override
-  String get periodProductOverdueTitle => 'Estimated product check time passed';
-
-  @override
-  String get periodProductOverdueBody =>
-      'The estimated time has passed. Check or change your product if you need to.';
-
-  @override
-  String get periodCheckProduct => 'Controlla il prodotto';
-
-  @override
-  String get periodChangeProduct => 'Cambia / svuota';
-
-  @override
-  String get periodProductChecked => 'Controllato';
-
-  @override
-  String get periodProductChanged => 'Cambiato o svuotato';
-
-  @override
-  String get periodPrivateNotes => 'Note';
-
-  @override
-  String get periodHealthConnectHint =>
-      'Se attivata, la sincronizzazione con Health Connect include solo i dati supportati su flusso e muco cervicale. Note e altri dettagli restano in Jesselicious.';
-
-  @override
-  String get periodOptional => 'Facoltativo';
-
-  @override
-  String get periodNotRecorded => 'Non registrato';
-
-  @override
-  String get periodDaySaved => 'Dettagli giornalieri salvati.';
-
-  @override
-  String get periodCycleDetails => 'Dettagli del ciclo';
-
-  @override
-  String get periodCycleNotes => 'Note sul ciclo';
-
-  @override
-  String get periodCycleLength => 'Durata del ciclo';
-
-  @override
-  String periodDays(int days) {
-    return '$days giorni';
-  }
-
-  @override
-  String get periodCycleRecord => 'Dati del ciclo';
-
-  @override
-  String get periodStarted => 'Iniziato';
-
-  @override
-  String get periodEnded => 'Terminato';
-
-  @override
-  String get periodEditCycle => 'Modifica i dettagli del ciclo';
-
-  @override
-  String get periodSymptomCramps => 'Crampi';
-
-  @override
-  String get periodSymptomBloating => 'Gonfiore';
-
-  @override
-  String get periodSymptomHeadache => 'Mal di testa';
-
-  @override
-  String get periodSymptomFatigue => 'Stanchezza';
-
-  @override
-  String get periodSymptomLowMood => 'Umore basso';
-
-  @override
-  String get periodSymptomNausea => 'Nausea';
-
-  @override
-  String get periodSymptomBackPain => 'Mal di schiena';
-
-  @override
-  String get periodSymptomBreastTenderness => 'Sensibilità al seno';
-
-  @override
-  String get periodSymptomDiarrhea => 'Diarrea';
-
-  @override
-  String get periodSymptomCravings => 'Voglie di cibo';
-
-  @override
-  String get periodSymptomInsomnia => 'Difficoltà a dormire';
-
-  @override
-  String get periodSymptomDizziness => 'Vertigini';
-
-  @override
-  String get healthLinkReadPeriods => 'Leggi i dati del ciclo';
-
-  @override
-  String get healthLinkReadPeriodsHint => 'Importa i cicli registrati dalle altre app per la salute.';
-
-  @override
-  String get healthLinkWritePeriods => 'Condividi i cicli con Health Connect';
-
-  @override
-  String get healthLinkWritePeriodsHint => 'Invia i dati del ciclo di Jesselicious a Health Connect.';
-
-  @override
-  String get periodHealthPermissionDenied => 'Permesso Health Connect non concesso.';
-
-  @override
-  String get healthPeriodSources => 'Registro Jesselicious · Health Connect';
-
-  @override
-  String get periodMarkOngoing => 'Segna come in corso';
-
-  @override
-  String get periodAverageCycle => 'Durata media del ciclo';
-
-  @override
-  String get periodOptionalDetails => 'Dettagli facoltativi';
-
-  @override
-  String get periodOngoing => 'In corso';
-
-  @override
-  String get periodAddEntry => 'Aggiungi una voce';
-
-  @override
-  String get periodAlreadyStarted => 'È già registrato l’inizio di un ciclo in questo giorno.';
 }

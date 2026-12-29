@@ -1,4 +1,3 @@
-
 import 'package:flutter/services.dart';
 import 'host.dart';
 
@@ -10,20 +9,6 @@ class HealthPeriodRecord {
   final String id;
   final DateTime start;
   final DateTime end;
-}
-
-class HealthPeriodDetailRecord {
-  const HealthPeriodDetailRecord({
-    required this.id,
-    required this.date,
-    required this.kind,
-    required this.value,
-  });
-
-  final String id;
-  final DateTime date;
-  final String kind;
-  final String value;
 }
 
 enum HealthMetric {
@@ -45,14 +30,14 @@ enum HealthMetric {
   final HealthGroup group;
 
   bool get daily => switch (this) {
-        restingHr || heartRate || distance || floors || elevation || activeKcal => true,
-        _ => false,
-      };
+    restingHr || heartRate || distance || floors || elevation || activeKcal => true,
+    _ => false,
+  };
 
   bool get summed => switch (this) {
-        sleep || distance || floors || elevation || activeKcal => true,
-        _ => false,
-      };
+    sleep || distance || floors || elevation || activeKcal => true,
+    _ => false,
+  };
 }
 
 class HealthMetrics {
@@ -131,77 +116,6 @@ class HealthMetrics {
       return null;
     } on MissingPluginException {
       return null;
-    }
-  }
-
-  static Future<List<HealthPeriodDetailRecord>?> readPeriodDetails(DateTime from, DateTime to) async {
-    if (!supportsPeriodSync) return null;
-    try {
-      final rows = await _channel.invokeListMethod<Object?>('readPeriodDetails', {
-        'from': from.millisecondsSinceEpoch,
-        'to': to.millisecondsSinceEpoch,
-      });
-      if (rows == null) return null;
-      return [
-        for (final row in rows)
-          if (row is Map &&
-              row['id'] is String &&
-              row['date'] is num &&
-              row['kind'] is String &&
-              row['value'] is String)
-            HealthPeriodDetailRecord(
-              id: row['id'] as String,
-              date: DateTime.fromMillisecondsSinceEpoch((row['date'] as num).toInt()),
-              kind: row['kind'] as String,
-              value: row['value'] as String,
-            ),
-      ];
-    } on PlatformException {
-      return null;
-    } on MissingPluginException {
-      return null;
-    }
-  }
-
-  static Future<bool> writePeriodDetail({
-    required String id,
-    required DateTime date,
-    required String kind,
-    required String value,
-  }) async {
-    if (!supportsPeriodSync || id.isEmpty) return false;
-    try {
-      return await _channel.invokeMethod<bool>('writePeriodDetail', {
-            'id': id,
-            'date': date.millisecondsSinceEpoch,
-            'kind': kind,
-            'value': value,
-          }) ??
-          false;
-    } on PlatformException {
-      return false;
-    } on MissingPluginException {
-      return false;
-    }
-  }
-
-  static Future<bool> writePeriod({
-    required String id,
-    required DateTime start,
-    required DateTime end,
-  }) async {
-    if (!supportsPeriodSync || id.isEmpty || !end.isAfter(start)) return false;
-    try {
-      return await _channel.invokeMethod<bool>('writePeriod', {
-            'id': id,
-            'start': start.millisecondsSinceEpoch,
-            'end': end.millisecondsSinceEpoch,
-          }) ??
-          false;
-    } on PlatformException {
-      return false;
-    } on MissingPluginException {
-      return false;
     }
   }
 
@@ -305,7 +219,9 @@ class HealthMetrics {
         merged.add([...s]);
       }
     }
-    return [for (final m in merged) [m[1], (m[1] - m[0]) / 60000]];
+    return [
+      for (final m in merged) [m[1], (m[1] - m[0]) / 60000],
+    ];
   }
 
   static Map<String, List<double>> byDay(HealthMetric metric, List<List<double>> rows) {

@@ -18764,14 +18764,14 @@ abstract class AppLocalizations {
   /// No description provided for @periodTrackingHint.
   ///
   /// In en, this message translates to:
-  /// **'Opt in to cycle logging; otherwise it stays out of your way.'**
+  /// **'Opt in to log period start and end dates.'**
   String get periodTrackingHint;
 
-  /// No description provided for @periodSlowDownHint.
+  /// No description provided for @periodSettingsOpenCalendar.
   ///
   /// In en, this message translates to:
-  /// **'Consider an easier session if you need it.'**
-  String get periodSlowDownHint;
+  /// **'Open period calendar'**
+  String get periodSettingsOpenCalendar;
 
   /// No description provided for @periodLogTitle.
   ///
@@ -18779,16 +18779,10 @@ abstract class AppLocalizations {
   /// **'Period log'**
   String get periodLogTitle;
 
-  /// No description provided for @periodEstimateDisclaimer.
-  ///
-  /// In en, this message translates to:
-  /// **'Calendar estimates only. They are not contraception or medical advice.'**
-  String get periodEstimateDisclaimer;
-
   /// No description provided for @periodCalendarIntro.
   ///
   /// In en, this message translates to:
-  /// **'Choose a day to log your period and optional daily details.'**
+  /// **'Log period start and end dates. Dates imported from Health Connect are read-only.'**
   String get periodCalendarIntro;
 
   /// No description provided for @periodLegendLogged.
@@ -18796,126 +18790,6 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Logged period'**
   String get periodLegendLogged;
-
-  /// No description provided for @periodLegendProjected.
-  ///
-  /// In en, this message translates to:
-  /// **'Projected period'**
-  String get periodLegendProjected;
-
-  /// No description provided for @periodLegendFertile.
-  ///
-  /// In en, this message translates to:
-  /// **'Estimated fertile window'**
-  String get periodLegendFertile;
-
-  /// No description provided for @periodLegendDetails.
-  ///
-  /// In en, this message translates to:
-  /// **'Day details logged'**
-  String get periodLegendDetails;
-
-  /// No description provided for @periodShowPeriodForecast.
-  ///
-  /// In en, this message translates to:
-  /// **'Show projected period'**
-  String get periodShowPeriodForecast;
-
-  /// No description provided for @periodShowFertilityForecast.
-  ///
-  /// In en, this message translates to:
-  /// **'Show estimated fertile window'**
-  String get periodShowFertilityForecast;
-
-  /// No description provided for @periodForecastNeedsHistory.
-  ///
-  /// In en, this message translates to:
-  /// **'No personal estimate yet. Log at least two cycle starts and two completed periods.'**
-  String get periodForecastNeedsHistory;
-
-  /// No description provided for @periodNextExpected.
-  ///
-  /// In en, this message translates to:
-  /// **'Estimated next period'**
-  String get periodNextExpected;
-
-  /// No description provided for @periodEstimatedPhase.
-  ///
-  /// In en, this message translates to:
-  /// **'Estimated phase for this day'**
-  String get periodEstimatedPhase;
-
-  /// No description provided for @periodLearnPhases.
-  ///
-  /// In en, this message translates to:
-  /// **'Learn about phases'**
-  String get periodLearnPhases;
-
-  /// No description provided for @periodPhasesTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Cycle phases'**
-  String get periodPhasesTitle;
-
-  /// No description provided for @periodPhasesIntro.
-  ///
-  /// In en, this message translates to:
-  /// **'A general guide only. Phase timing varies between people and cycles.'**
-  String get periodPhasesIntro;
-
-  /// No description provided for @periodPhaseMenstrual.
-  ///
-  /// In en, this message translates to:
-  /// **'Menstrual phase'**
-  String get periodPhaseMenstrual;
-
-  /// No description provided for @periodPhaseFollicular.
-  ///
-  /// In en, this message translates to:
-  /// **'Follicular phase'**
-  String get periodPhaseFollicular;
-
-  /// No description provided for @periodPhaseOvulatory.
-  ///
-  /// In en, this message translates to:
-  /// **'Ovulatory phase'**
-  String get periodPhaseOvulatory;
-
-  /// No description provided for @periodPhaseLuteal.
-  ///
-  /// In en, this message translates to:
-  /// **'Luteal phase'**
-  String get periodPhaseLuteal;
-
-  /// No description provided for @periodPhaseMenstrualInfo.
-  ///
-  /// In en, this message translates to:
-  /// **'The uterine lining is shed during menstrual bleeding.'**
-  String get periodPhaseMenstrualInfo;
-
-  /// No description provided for @periodPhaseFollicularInfo.
-  ///
-  /// In en, this message translates to:
-  /// **'Follicles develop and the uterine lining may build again.'**
-  String get periodPhaseFollicularInfo;
-
-  /// No description provided for @periodPhaseOvulatoryInfo.
-  ///
-  /// In en, this message translates to:
-  /// **'Ovulation may occur around this phase; a calendar estimate cannot confirm it.'**
-  String get periodPhaseOvulatoryInfo;
-
-  /// No description provided for @periodPhaseLutealInfo.
-  ///
-  /// In en, this message translates to:
-  /// **'This phase follows ovulation; its length and symptoms can vary.'**
-  String get periodPhaseLutealInfo;
-
-  /// No description provided for @periodPhaseCaveat.
-  ///
-  /// In en, this message translates to:
-  /// **'These descriptions are educational, not a diagnosis or a way to determine fertility. Ask a qualified clinician about health concerns.'**
-  String get periodPhaseCaveat;
 
   /// No description provided for @periodSelectedDay.
   ///
@@ -18941,863 +18815,41 @@ abstract class AppLocalizations {
   /// **'This day is already within a recorded period.'**
   String get periodAlreadyRecorded;
 
-  /// No description provided for @periodDailyDetailsTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Daily details'**
-  String get periodDailyDetailsTitle;
-
-  /// No description provided for @periodDailyWellbeing.
-  ///
-  /// In en, this message translates to:
-  /// **'Daily wellbeing'**
-  String get periodDailyWellbeing;
-
-  /// No description provided for @periodDailyWellbeingHint.
-  ///
-  /// In en, this message translates to:
-  /// **'Optional ratings for this day, separate from workout check-ins.'**
-  String get periodDailyWellbeingHint;
-
   /// No description provided for @periodFromHealthConnect.
   ///
   /// In en, this message translates to:
   /// **'From Health Connect'**
   String get periodFromHealthConnect;
 
-  /// No description provided for @periodFlow.
-  ///
-  /// In en, this message translates to:
-  /// **'Flow'**
-  String get periodFlow;
-
-  /// No description provided for @periodFlowIntensity.
-  ///
-  /// In en, this message translates to:
-  /// **'Flow intensity'**
-  String get periodFlowIntensity;
-
-  /// No description provided for @periodFlowSpotting.
-  ///
-  /// In en, this message translates to:
-  /// **'Spotting'**
-  String get periodFlowSpotting;
-
-  /// No description provided for @periodFlowLight.
-  ///
-  /// In en, this message translates to:
-  /// **'Light'**
-  String get periodFlowLight;
-
-  /// No description provided for @periodFlowMedium.
-  ///
-  /// In en, this message translates to:
-  /// **'Medium'**
-  String get periodFlowMedium;
-
-  /// No description provided for @periodFlowHeavy.
-  ///
-  /// In en, this message translates to:
-  /// **'Heavy'**
-  String get periodFlowHeavy;
-
-  /// No description provided for @periodClots.
-  ///
-  /// In en, this message translates to:
-  /// **'Clots noticed'**
-  String get periodClots;
-
-  /// No description provided for @periodClotsNone.
-  ///
-  /// In en, this message translates to:
-  /// **'None'**
-  String get periodClotsNone;
-
-  /// No description provided for @periodClotsSmall.
-  ///
-  /// In en, this message translates to:
-  /// **'Small'**
-  String get periodClotsSmall;
-
-  /// No description provided for @periodClotsMedium.
-  ///
-  /// In en, this message translates to:
-  /// **'Medium'**
-  String get periodClotsMedium;
-
-  /// No description provided for @periodClotsLarge.
-  ///
-  /// In en, this message translates to:
-  /// **'Large'**
-  String get periodClotsLarge;
-
-  /// No description provided for @periodPainLevel.
-  ///
-  /// In en, this message translates to:
-  /// **'Pain or cramps (0–10)'**
-  String get periodPainLevel;
-
-  /// No description provided for @periodNone.
-  ///
-  /// In en, this message translates to:
-  /// **'none'**
-  String get periodNone;
-
-  /// No description provided for @periodSymptoms.
-  ///
-  /// In en, this message translates to:
-  /// **'Symptoms'**
-  String get periodSymptoms;
-
-  /// No description provided for @periodCervicalMucus.
-  ///
-  /// In en, this message translates to:
-  /// **'Cervical mucus'**
-  String get periodCervicalMucus;
-
-  /// No description provided for @periodMucusDry.
-  ///
-  /// In en, this message translates to:
-  /// **'Dry'**
-  String get periodMucusDry;
-
-  /// No description provided for @periodMucusSticky.
-  ///
-  /// In en, this message translates to:
-  /// **'Sticky'**
-  String get periodMucusSticky;
-
-  /// No description provided for @periodMucusCreamy.
-  ///
-  /// In en, this message translates to:
-  /// **'Creamy'**
-  String get periodMucusCreamy;
-
-  /// No description provided for @periodMucusWatery.
-  ///
-  /// In en, this message translates to:
-  /// **'Watery'**
-  String get periodMucusWatery;
-
-  /// No description provided for @periodMucusEggWhite.
-  ///
-  /// In en, this message translates to:
-  /// **'Egg-white-like'**
-  String get periodMucusEggWhite;
-
-  /// No description provided for @periodProduct.
-  ///
-  /// In en, this message translates to:
-  /// **'Period product'**
-  String get periodProduct;
-
-  /// No description provided for @periodProductPad.
-  ///
-  /// In en, this message translates to:
-  /// **'Pad'**
-  String get periodProductPad;
-
-  /// No description provided for @periodProductTampon.
-  ///
-  /// In en, this message translates to:
-  /// **'Tampon'**
-  String get periodProductTampon;
-
-  /// No description provided for @periodProductCup.
-  ///
-  /// In en, this message translates to:
-  /// **'Cup'**
-  String get periodProductCup;
-
-  /// No description provided for @periodProductDisc.
-  ///
-  /// In en, this message translates to:
-  /// **'Disc'**
-  String get periodProductDisc;
-
-  /// No description provided for @periodProductOther.
-  ///
-  /// In en, this message translates to:
-  /// **'Other'**
-  String get periodProductOther;
-
-  /// No description provided for @periodProductProfile.
-  ///
-  /// In en, this message translates to:
-  /// **'Product profile'**
-  String get periodProductProfile;
-
-  /// No description provided for @periodProductNoProfileSelected.
-  ///
-  /// In en, this message translates to:
-  /// **'No profile selected'**
-  String get periodProductNoProfileSelected;
-
-  /// No description provided for @periodProductProfileHistoryHint.
-  ///
-  /// In en, this message translates to:
-  /// **'Reuse a device profile; each event keeps a snapshot so later edits do not change history.'**
-  String get periodProductProfileHistoryHint;
-
-  /// No description provided for @periodProductAddProfile.
-  ///
-  /// In en, this message translates to:
-  /// **'Add profile'**
-  String get periodProductAddProfile;
-
-  /// No description provided for @periodProductEditProfile.
-  ///
-  /// In en, this message translates to:
-  /// **'Edit profile'**
-  String get periodProductEditProfile;
-
-  /// No description provided for @periodProductRemoveProfile.
-  ///
-  /// In en, this message translates to:
-  /// **'Remove profile'**
-  String get periodProductRemoveProfile;
-
-  /// No description provided for @periodProductRemoveProfileConfirmation.
-  ///
-  /// In en, this message translates to:
-  /// **'This removes the reusable profile only. Saved event snapshots stay in your history.'**
-  String get periodProductRemoveProfileConfirmation;
-
-  /// No description provided for @periodProductProfileName.
-  ///
-  /// In en, this message translates to:
-  /// **'Profile name'**
-  String get periodProductProfileName;
-
-  /// No description provided for @periodProductCapacityMl.
-  ///
-  /// In en, this message translates to:
-  /// **'Capacity'**
-  String get periodProductCapacityMl;
-
-  /// No description provided for @periodProductAbsorbency.
-  ///
-  /// In en, this message translates to:
-  /// **'Absorbency'**
-  String get periodProductAbsorbency;
-
-  /// No description provided for @periodProductAbsorbencyLight.
-  ///
-  /// In en, this message translates to:
-  /// **'Light'**
-  String get periodProductAbsorbencyLight;
-
-  /// No description provided for @periodProductAbsorbencyRegular.
-  ///
-  /// In en, this message translates to:
-  /// **'Regular'**
-  String get periodProductAbsorbencyRegular;
-
-  /// No description provided for @periodProductAbsorbencySuper.
-  ///
-  /// In en, this message translates to:
-  /// **'Super'**
-  String get periodProductAbsorbencySuper;
-
-  /// No description provided for @periodProductAbsorbencySuperPlus.
-  ///
-  /// In en, this message translates to:
-  /// **'Super plus'**
-  String get periodProductAbsorbencySuperPlus;
-
-  /// No description provided for @periodProductStop.
-  ///
-  /// In en, this message translates to:
-  /// **'Stop using product'**
-  String get periodProductStop;
-
-  /// No description provided for @periodProductStopped.
-  ///
-  /// In en, this message translates to:
-  /// **'Use stopped'**
-  String get periodProductStopped;
-
-  /// No description provided for @periodProductReadingTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Log a product reading'**
-  String get periodProductReadingTitle;
-
-  /// No description provided for @periodProductReadingHint.
-  ///
-  /// In en, this message translates to:
-  /// **'This is an observation, not a safety guarantee. Skip the reading if you are unsure.'**
-  String get periodProductReadingHint;
-
-  /// No description provided for @periodProductCheckReadingTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Record a check reading'**
-  String get periodProductCheckReadingTitle;
-
-  /// No description provided for @periodProductCheckReadingHint.
-  ///
-  /// In en, this message translates to:
-  /// **'Record what you observed. A check does not restart the current interval.'**
-  String get periodProductCheckReadingHint;
-
-  /// No description provided for @periodProductChangeReadingTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Reading before replacement'**
-  String get periodProductChangeReadingTitle;
-
-  /// No description provided for @periodProductChangeReadingHint.
-  ///
-  /// In en, this message translates to:
-  /// **'If known, record the used product before replacing or emptying it. This change starts a fresh interval.'**
-  String get periodProductChangeReadingHint;
-
-  /// No description provided for @periodProductReadingVolume.
-  ///
-  /// In en, this message translates to:
-  /// **'Observed volume'**
-  String get periodProductReadingVolume;
-
-  /// No description provided for @periodProductCapacityHint.
-  ///
-  /// In en, this message translates to:
-  /// **'Profile capacity: {capacity} mL'**
-  String periodProductCapacityHint(int capacity);
-
-  /// No description provided for @periodProductFullness.
-  ///
-  /// In en, this message translates to:
-  /// **'Approximate saturation'**
-  String get periodProductFullness;
-
-  /// No description provided for @periodProductSaveWithoutReading.
-  ///
-  /// In en, this message translates to:
-  /// **'Save without reading'**
-  String get periodProductSaveWithoutReading;
-
-  /// No description provided for @periodProductEventVolume.
-  ///
-  /// In en, this message translates to:
-  /// **'Observed {ml} mL'**
-  String periodProductEventVolume(int ml);
-
-  /// No description provided for @periodProductEventFullness.
-  ///
-  /// In en, this message translates to:
-  /// **'Approx. {percent}% full'**
-  String periodProductEventFullness(int percent);
-
-  /// No description provided for @periodProductRequiredValue.
-  ///
-  /// In en, this message translates to:
-  /// **'Enter a valid value.'**
-  String get periodProductRequiredValue;
-
   /// No description provided for @periodInsightsTitle.
   ///
   /// In en, this message translates to:
-  /// **'Cycle & training patterns'**
+  /// **'Period & workout patterns'**
   String get periodInsightsTitle;
 
   /// No description provided for @periodInsightsIntro.
   ///
   /// In en, this message translates to:
-  /// **'Explore your daily wellbeing and workout check-ins across estimated cycle phases and days.'**
+  /// **'Compare workout performance on logged period dates with other workout dates.'**
   String get periodInsightsIntro;
-
-  /// No description provided for @periodInsightsDailyDays.
-  ///
-  /// In en, this message translates to:
-  /// **'Wellbeing logged: {count, plural, =0{no days} =1{1 unique day} other{{count} unique days}}'**
-  String periodInsightsDailyDays(int count);
-
-  /// No description provided for @periodInsightsRatedSessions.
-  ///
-  /// In en, this message translates to:
-  /// **'Workout ratings: {count, plural, =0{no rated sessions} =1{1 rated session} other{{count} rated sessions}}'**
-  String periodInsightsRatedSessions(int count);
-
-  /// No description provided for @periodInsightsDailySection.
-  ///
-  /// In en, this message translates to:
-  /// **'Daily wellbeing'**
-  String get periodInsightsDailySection;
-
-  /// No description provided for @periodInsightsWorkoutSection.
-  ///
-  /// In en, this message translates to:
-  /// **'Workout sessions'**
-  String get periodInsightsWorkoutSection;
-
-  /// No description provided for @periodInsightsWorkoutEnergy.
-  ///
-  /// In en, this message translates to:
-  /// **'Session energy'**
-  String get periodInsightsWorkoutEnergy;
-
-  /// No description provided for @periodInsightsWorkoutSleep.
-  ///
-  /// In en, this message translates to:
-  /// **'Session sleep'**
-  String get periodInsightsWorkoutSleep;
-
-  /// No description provided for @periodInsightsWorkoutStrain.
-  ///
-  /// In en, this message translates to:
-  /// **'Workout strain'**
-  String get periodInsightsWorkoutStrain;
-
-  /// No description provided for @periodInsightsWorkoutFeel.
-  ///
-  /// In en, this message translates to:
-  /// **'Session feel'**
-  String get periodInsightsWorkoutFeel;
-
-  /// No description provided for @periodInsightsByPhase.
-  ///
-  /// In en, this message translates to:
-  /// **'By estimated phase'**
-  String get periodInsightsByPhase;
-
-  /// No description provided for @periodInsightsByCycleDay.
-  ///
-  /// In en, this message translates to:
-  /// **'By cycle day'**
-  String get periodInsightsByCycleDay;
 
   /// No description provided for @periodInsightsNoData.
   ///
   /// In en, this message translates to:
-  /// **'Add day-level energy or sleep in the period calendar, or rate a workout, to build your cycle charts.'**
+  /// **'Log period dates and workouts to compare performance across your records.'**
   String get periodInsightsNoData;
 
   /// No description provided for @periodInsightsNoMetric.
   ///
   /// In en, this message translates to:
-  /// **'There are no observations for this measure yet. Choose another measure or add a rating.'**
+  /// **'No observations for this measure yet.'**
   String get periodInsightsNoMetric;
-
-  /// No description provided for @periodInsightsNoPhase.
-  ///
-  /// In en, this message translates to:
-  /// **'No phase can be estimated for these records yet. Log a period start to begin a cycle comparison.'**
-  String get periodInsightsNoPhase;
-
-  /// No description provided for @periodInsightsNoCycleDays.
-  ///
-  /// In en, this message translates to:
-  /// **'No cycle days can be estimated for these records yet. Log a period start to begin a cycle-day comparison.'**
-  String get periodInsightsNoCycleDays;
-
-  /// No description provided for @periodInsightsDailyMetricCount.
-  ///
-  /// In en, this message translates to:
-  /// **'Based on {count, plural, =1{1 unique logged day} other{{count} unique logged days}}'**
-  String periodInsightsDailyMetricCount(int count);
-
-  /// No description provided for @periodInsightsWorkoutMetricCount.
-  ///
-  /// In en, this message translates to:
-  /// **'Based on {count, plural, =1{1 rated workout session} other{{count} rated workout sessions}}'**
-  String periodInsightsWorkoutMetricCount(int count);
-
-  /// No description provided for @periodInsightsLowSample.
-  ///
-  /// In en, this message translates to:
-  /// **'Early signal only: fewer than three observations. Treat this as a prompt for reflection, not a conclusion.'**
-  String get periodInsightsLowSample;
-
-  /// No description provided for @periodInsightsUnassignedPhase.
-  ///
-  /// In en, this message translates to:
-  /// **'{count} observation(s) have no estimated phase because no earlier period start is logged.'**
-  String periodInsightsUnassignedPhase(int count);
-
-  /// No description provided for @periodInsightsUnassignedCycleDay.
-  ///
-  /// In en, this message translates to:
-  /// **'{count} observation(s) have no estimated cycle day because no earlier period start is logged.'**
-  String periodInsightsUnassignedCycleDay(int count);
-
-  /// No description provided for @periodInsightsEstimatedNote.
-  ///
-  /// In en, this message translates to:
-  /// **'Cycle phases and cycle days are estimates based on recorded period starts and typical cycle assumptions.'**
-  String get periodInsightsEstimatedNote;
 
   /// No description provided for @periodInsightsAssociationNote.
   ///
   /// In en, this message translates to:
-  /// **'These are patterns in your records, not evidence that your cycle caused a change in wellbeing or training.'**
+  /// **'Patterns are associations, not proof your cycle caused a change. Missing period logs and differences in workout mix can affect comparisons.'**
   String get periodInsightsAssociationNote;
-
-  /// No description provided for @periodInsightsCount.
-  ///
-  /// In en, this message translates to:
-  /// **'n = {count}'**
-  String periodInsightsCount(int count);
-
-  /// No description provided for @periodInsightsPhasePoint.
-  ///
-  /// In en, this message translates to:
-  /// **'{phase}: average {mean} out of 5 from {count} observations'**
-  String periodInsightsPhasePoint(String phase, String mean, int count);
-
-  /// No description provided for @periodInsightsPhasePointEmpty.
-  ///
-  /// In en, this message translates to:
-  /// **'{phase}: no recorded observations'**
-  String periodInsightsPhasePointEmpty(String phase);
-
-  /// No description provided for @periodInsightsPhaseScale.
-  ///
-  /// In en, this message translates to:
-  /// **'Average rating on a 1–5 scale · n is the number of observations'**
-  String get periodInsightsPhaseScale;
-
-  /// No description provided for @periodInsightsCycleDayScale.
-  ///
-  /// In en, this message translates to:
-  /// **'Average rating on a 1–5 scale · observation counts are shown below each bar'**
-  String get periodInsightsCycleDayScale;
-
-  /// No description provided for @periodInsightsCycleDayPoint.
-  ///
-  /// In en, this message translates to:
-  /// **'Cycle day {day}: average {mean} from {count} observations'**
-  String periodInsightsCycleDayPoint(int day, String mean, int count);
-
-  /// No description provided for @periodInsightsCycleDayLabel.
-  ///
-  /// In en, this message translates to:
-  /// **'Day {day}'**
-  String periodInsightsCycleDayLabel(int day);
-
-  /// No description provided for @periodLegendWellbeing.
-  ///
-  /// In en, this message translates to:
-  /// **'Daily wellbeing'**
-  String get periodLegendWellbeing;
-
-  /// No description provided for @periodLegendProduct.
-  ///
-  /// In en, this message translates to:
-  /// **'Product events'**
-  String get periodLegendProduct;
-
-  /// No description provided for @periodProductTimerTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Product check estimate'**
-  String get periodProductTimerTitle;
-
-  /// No description provided for @periodProductTimerNone.
-  ///
-  /// In en, this message translates to:
-  /// **'Log a product change to start an interval. A check alone will not restart the timer.'**
-  String get periodProductTimerNone;
-
-  /// No description provided for @periodProductTimerStopped.
-  ///
-  /// In en, this message translates to:
-  /// **'Use is stopped. There is no active estimate or reminder.'**
-  String get periodProductTimerStopped;
-
-  /// No description provided for @periodProductTimerInsufficient.
-  ///
-  /// In en, this message translates to:
-  /// **'There is not enough compatible reading history for an estimate. Log more observations or choose a personal fallback interval.'**
-  String get periodProductTimerInsufficient;
-
-  /// No description provided for @periodProductTimerModeled.
-  ///
-  /// In en, this message translates to:
-  /// **'Estimate modeled from {count} measured intervals.'**
-  String periodProductTimerModeled(int count);
-
-  /// No description provided for @periodProductTimerFallback.
-  ///
-  /// In en, this message translates to:
-  /// **'Using your personal fallback interval; this is not based on measured fullness.'**
-  String get periodProductTimerFallback;
-
-  /// No description provided for @periodProductTimerOverdue.
-  ///
-  /// In en, this message translates to:
-  /// **'The estimated check time has passed. This is not a safety alert.'**
-  String get periodProductTimerOverdue;
-
-  /// No description provided for @periodProductDueAt.
-  ///
-  /// In en, this message translates to:
-  /// **'Estimated check time: {time}'**
-  String periodProductDueAt(String time);
-
-  /// No description provided for @periodProductCountdown.
-  ///
-  /// In en, this message translates to:
-  /// **'{hours} h {minutes} min remaining'**
-  String periodProductCountdown(int hours, int minutes);
-
-  /// No description provided for @periodProductEstimateCaveat.
-  ///
-  /// In en, this message translates to:
-  /// **'Estimates are uncertain and are not guarantees of product safety. Follow product instructions and your own needs.'**
-  String get periodProductEstimateCaveat;
-
-  /// No description provided for @periodProductReminderSettings.
-  ///
-  /// In en, this message translates to:
-  /// **'Product check reminders'**
-  String get periodProductReminderSettings;
-
-  /// No description provided for @periodProductReminderHint.
-  ///
-  /// In en, this message translates to:
-  /// **'Optional notifications based on your estimate.'**
-  String get periodProductReminderHint;
-
-  /// No description provided for @periodProductReminderLead.
-  ///
-  /// In en, this message translates to:
-  /// **'Reminder lead time'**
-  String get periodProductReminderLead;
-
-  /// No description provided for @periodProductLeadMinutes.
-  ///
-  /// In en, this message translates to:
-  /// **'{minutes} minutes before'**
-  String periodProductLeadMinutes(int minutes);
-
-  /// No description provided for @periodProductReminderTarget.
-  ///
-  /// In en, this message translates to:
-  /// **'Personal check target: {percent}%'**
-  String periodProductReminderTarget(int percent);
-
-  /// No description provided for @periodProductReminderFallback.
-  ///
-  /// In en, this message translates to:
-  /// **'Personal interval fallback'**
-  String get periodProductReminderFallback;
-
-  /// No description provided for @periodProductFallbackHint.
-  ///
-  /// In en, this message translates to:
-  /// **'Used only when there is not enough compatible measured history. Choose an interval that fits your product instructions and needs.'**
-  String get periodProductFallbackHint;
-
-  /// No description provided for @periodProductNoFallback.
-  ///
-  /// In en, this message translates to:
-  /// **'Off'**
-  String get periodProductNoFallback;
-
-  /// No description provided for @periodProductFallbackHours.
-  ///
-  /// In en, this message translates to:
-  /// **'{hours} h after change'**
-  String periodProductFallbackHours(int hours);
-
-  /// No description provided for @periodProductReminderTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Product check reminder'**
-  String get periodProductReminderTitle;
-
-  /// No description provided for @periodProductReminderBody.
-  ///
-  /// In en, this message translates to:
-  /// **'Your personal estimate suggests checking your product now. This is not a safety guarantee.'**
-  String get periodProductReminderBody;
-
-  /// No description provided for @periodProductOverdueTitle.
-  ///
-  /// In en, this message translates to:
-  /// **'Estimated product check time passed'**
-  String get periodProductOverdueTitle;
-
-  /// No description provided for @periodProductOverdueBody.
-  ///
-  /// In en, this message translates to:
-  /// **'The estimated time has passed. Check or change your product if you need to.'**
-  String get periodProductOverdueBody;
-
-  /// No description provided for @periodCheckProduct.
-  ///
-  /// In en, this message translates to:
-  /// **'Check product'**
-  String get periodCheckProduct;
-
-  /// No description provided for @periodChangeProduct.
-  ///
-  /// In en, this message translates to:
-  /// **'Changed / emptied'**
-  String get periodChangeProduct;
-
-  /// No description provided for @periodProductChecked.
-  ///
-  /// In en, this message translates to:
-  /// **'Checked'**
-  String get periodProductChecked;
-
-  /// No description provided for @periodProductChanged.
-  ///
-  /// In en, this message translates to:
-  /// **'Changed or emptied'**
-  String get periodProductChanged;
-
-  /// No description provided for @periodPrivateNotes.
-  ///
-  /// In en, this message translates to:
-  /// **'Notes'**
-  String get periodPrivateNotes;
-
-  /// No description provided for @periodHealthConnectHint.
-  ///
-  /// In en, this message translates to:
-  /// **'If enabled, supported flow and cervical mucus records can sync to Health Connect.'**
-  String get periodHealthConnectHint;
-
-  /// No description provided for @periodOptional.
-  ///
-  /// In en, this message translates to:
-  /// **'Optional'**
-  String get periodOptional;
-
-  /// No description provided for @periodNotRecorded.
-  ///
-  /// In en, this message translates to:
-  /// **'Not recorded'**
-  String get periodNotRecorded;
-
-  /// No description provided for @periodDaySaved.
-  ///
-  /// In en, this message translates to:
-  /// **'Daily details saved.'**
-  String get periodDaySaved;
-
-  /// No description provided for @periodCycleDetails.
-  ///
-  /// In en, this message translates to:
-  /// **'Cycle details'**
-  String get periodCycleDetails;
-
-  /// No description provided for @periodCycleNotes.
-  ///
-  /// In en, this message translates to:
-  /// **'Cycle notes'**
-  String get periodCycleNotes;
-
-  /// No description provided for @periodCycleLength.
-  ///
-  /// In en, this message translates to:
-  /// **'Cycle length'**
-  String get periodCycleLength;
-
-  /// No description provided for @periodDays.
-  ///
-  /// In en, this message translates to:
-  /// **'{days} days'**
-  String periodDays(int days);
-
-  /// No description provided for @periodCycleRecord.
-  ///
-  /// In en, this message translates to:
-  /// **'Period record'**
-  String get periodCycleRecord;
-
-  /// No description provided for @periodStarted.
-  ///
-  /// In en, this message translates to:
-  /// **'Started'**
-  String get periodStarted;
-
-  /// No description provided for @periodEnded.
-  ///
-  /// In en, this message translates to:
-  /// **'Ended'**
-  String get periodEnded;
-
-  /// No description provided for @periodEditCycle.
-  ///
-  /// In en, this message translates to:
-  /// **'Edit cycle details'**
-  String get periodEditCycle;
-
-  /// No description provided for @periodSymptomCramps.
-  ///
-  /// In en, this message translates to:
-  /// **'Cramps'**
-  String get periodSymptomCramps;
-
-  /// No description provided for @periodSymptomBloating.
-  ///
-  /// In en, this message translates to:
-  /// **'Bloating'**
-  String get periodSymptomBloating;
-
-  /// No description provided for @periodSymptomHeadache.
-  ///
-  /// In en, this message translates to:
-  /// **'Headache'**
-  String get periodSymptomHeadache;
-
-  /// No description provided for @periodSymptomFatigue.
-  ///
-  /// In en, this message translates to:
-  /// **'Fatigue'**
-  String get periodSymptomFatigue;
-
-  /// No description provided for @periodSymptomLowMood.
-  ///
-  /// In en, this message translates to:
-  /// **'Low mood'**
-  String get periodSymptomLowMood;
-
-  /// No description provided for @periodSymptomNausea.
-  ///
-  /// In en, this message translates to:
-  /// **'Nausea'**
-  String get periodSymptomNausea;
-
-  /// No description provided for @periodSymptomBackPain.
-  ///
-  /// In en, this message translates to:
-  /// **'Back pain'**
-  String get periodSymptomBackPain;
-
-  /// No description provided for @periodSymptomBreastTenderness.
-  ///
-  /// In en, this message translates to:
-  /// **'Breast tenderness'**
-  String get periodSymptomBreastTenderness;
-
-  /// No description provided for @periodSymptomDiarrhea.
-  ///
-  /// In en, this message translates to:
-  /// **'Diarrhea'**
-  String get periodSymptomDiarrhea;
-
-  /// No description provided for @periodSymptomCravings.
-  ///
-  /// In en, this message translates to:
-  /// **'Cravings'**
-  String get periodSymptomCravings;
-
-  /// No description provided for @periodSymptomInsomnia.
-  ///
-  /// In en, this message translates to:
-  /// **'Sleep difficulty'**
-  String get periodSymptomInsomnia;
-
-  /// No description provided for @periodSymptomDizziness.
-  ///
-  /// In en, this message translates to:
-  /// **'Dizziness'**
-  String get periodSymptomDizziness;
 
   /// No description provided for @healthLinkReadPeriods.
   ///
@@ -19805,71 +18857,89 @@ abstract class AppLocalizations {
   /// **'Read period records'**
   String get healthLinkReadPeriods;
 
-  /// No description provided for @healthLinkReadPeriodsHint.
-  ///
-  /// In en, this message translates to:
-  /// **'Import periods recorded by your other health apps.'**
-  String get healthLinkReadPeriodsHint;
-
-  /// No description provided for @healthLinkWritePeriods.
-  ///
-  /// In en, this message translates to:
-  /// **'Share periods with Health Connect'**
-  String get healthLinkWritePeriods;
-
-  /// No description provided for @healthLinkWritePeriodsHint.
-  ///
-  /// In en, this message translates to:
-  /// **'Send completed periods you log here to Health Connect.'**
-  String get healthLinkWritePeriodsHint;
-
   /// No description provided for @periodHealthPermissionDenied.
   ///
   /// In en, this message translates to:
   /// **'Health Connect permission was not granted.'**
   String get periodHealthPermissionDenied;
 
-  /// No description provided for @healthPeriodSources.
+  /// No description provided for @periodHealthReadOnly.
   ///
   /// In en, this message translates to:
-  /// **'Jesselicious log · Health Connect'**
-  String get healthPeriodSources;
+  /// **'Import dates only. GymMane will not write period data to Health Connect.'**
+  String get periodHealthReadOnly;
 
-  /// No description provided for @periodMarkOngoing.
+  /// No description provided for @periodRecentEntries.
   ///
   /// In en, this message translates to:
-  /// **'Mark ongoing'**
-  String get periodMarkOngoing;
+  /// **'Recent periods'**
+  String get periodRecentEntries;
 
-  /// No description provided for @periodAverageCycle.
+  /// No description provided for @periodNoEntries.
   ///
   /// In en, this message translates to:
-  /// **'Average cycle'**
-  String get periodAverageCycle;
+  /// **'No period dates logged yet.'**
+  String get periodNoEntries;
 
-  /// No description provided for @periodOptionalDetails.
+  /// No description provided for @periodEntryOngoing.
   ///
   /// In en, this message translates to:
-  /// **'Optional details'**
-  String get periodOptionalDetails;
+  /// **'No end date recorded'**
+  String get periodEntryOngoing;
 
-  /// No description provided for @periodOngoing.
+  /// No description provided for @periodEntryRange.
   ///
   /// In en, this message translates to:
-  /// **'Ongoing'**
-  String get periodOngoing;
+  /// **'{start} – {end}'**
+  String periodEntryRange(String start, String end);
 
-  /// No description provided for @periodAddEntry.
+  /// No description provided for @periodDeleteEntryBody.
   ///
   /// In en, this message translates to:
-  /// **'Add a new entry'**
-  String get periodAddEntry;
+  /// **'Remove this period date range? You can add it again later.'**
+  String get periodDeleteEntryBody;
 
-  /// No description provided for @periodAlreadyStarted.
+  /// No description provided for @periodInsightsOnPeriodDates.
   ///
   /// In en, this message translates to:
-  /// **'A period is already recorded as starting on this day.'**
-  String get periodAlreadyStarted;
+  /// **'On logged period dates'**
+  String get periodInsightsOnPeriodDates;
+
+  /// No description provided for @periodInsightsOtherDates.
+  ///
+  /// In en, this message translates to:
+  /// **'Other workout dates'**
+  String get periodInsightsOtherDates;
+
+  /// No description provided for @periodInsightsSessionDays.
+  ///
+  /// In en, this message translates to:
+  /// **'{sessions} sessions · {days} workout days'**
+  String periodInsightsSessionDays(int sessions, int days);
+
+  /// No description provided for @periodInsightsVolume.
+  ///
+  /// In en, this message translates to:
+  /// **'Average lifting volume'**
+  String get periodInsightsVolume;
+
+  /// No description provided for @periodInsightsSetCount.
+  ///
+  /// In en, this message translates to:
+  /// **'Average working sets'**
+  String get periodInsightsSetCount;
+
+  /// No description provided for @periodInsightsDuration.
+  ///
+  /// In en, this message translates to:
+  /// **'Average session length'**
+  String get periodInsightsDuration;
+
+  /// No description provided for @periodInsightsValue.
+  ///
+  /// In en, this message translates to:
+  /// **'{value} (n={count})'**
+  String periodInsightsValue(String value, int count);
 }
 
 class _AppLocalizationsDelegate extends LocalizationsDelegate<AppLocalizations> {
