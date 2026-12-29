@@ -16,17 +16,6 @@ subprojects {
     project.layout.buildDirectory.value(newSubprojectBuildDir)
 }
 subprojects {
-    if (name == "file_picker") {
-        plugins.withId("com.android.library") {
-            extensions.configure<com.android.build.api.variant.LibraryAndroidComponentsExtension>("androidComponents") {
-                finalizeDsl { androidExtension ->
-                    androidExtension.compileSdk = 36
-                }
-            }
-        }
-    }
-}
-subprojects {
     project.evaluationDependsOn(":app")
 }
 
