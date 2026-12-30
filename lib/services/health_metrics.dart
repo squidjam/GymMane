@@ -29,6 +29,8 @@ enum HealthMetric {
 
   final HealthGroup group;
 
+  static List<HealthMetric> get offered => [for (final m in values) if (m != elevation || !onIOS) m];
+
   bool get daily => switch (this) {
     restingHr || heartRate || distance || floors || elevation || activeKcal => true,
     _ => false,
@@ -111,6 +113,26 @@ class HealthMetrics {
               start: DateTime.fromMillisecondsSinceEpoch((row['start'] as num).toInt()),
               end: DateTime.fromMillisecondsSinceEpoch((row['end'] as num).toInt()),
             ),
+      ];
+    } on PlatformException {
+      return null;
+    } on MissingPluginException {
+      return null;
+    }
+  }
+
+  static Future<List<List<double>>?> workoutRoute(DateTime start, DateTime end, {required bool ask}) async {
+    if (!onAndroid) return null;
+    try {
+      final rows = await _channel.invokeListMethod<Object?>('workoutRoute', {
+        'start': start.millisecondsSinceEpoch,
+        'end': end.millisecondsSinceEpoch,
+        'ask': ask,
+      });
+      if (rows == null) return null;
+      return [
+        for (final r in rows)
+          if (r is List && r.length >= 4) [for (final v in r) (v as num).toDouble()],
       ];
     } on PlatformException {
       return null;

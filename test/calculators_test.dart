@@ -209,7 +209,7 @@ void main() {
     test('ramps 40/60/80% of the target, the same ramp as the automatic warm-ups', () {
       fit.warmupTarget = 100;
       final sets = fit.warmupSets;
-      expect(sets.map((s) => s.pct), ['40%', '60%', '80%']);
+      expect(sets.map((s) => s.pct), ['40\u00A0%', '60\u00A0%', '80\u00A0%']);
       expect(sets.map((s) => s.weight), [40.0, 60.0, 80.0]);
       expect(sets.map((s) => s.reps), [10, 5, 3]);
     });
@@ -289,6 +289,14 @@ void main() {
     expect(fit.suggestedActivity, 1.55);
     log(24);
     expect(fit.suggestedActivity, 1.725);
+    fit.sessions.clear();
+    for (var i = 0; i < 8; i++) {
+      final day = DateTime(now.year, now.month, now.day - 1 - i * 3, 18);
+      for (var j = 0; j < 3; j++) {
+        fit.sessions.add(LoggedSession(day.add(Duration(minutes: 40 * j)), 1800, []));
+      }
+    }
+    expect(fit.suggestedActivity, 1.375);
     fit.sessions.clear();
   });
 }

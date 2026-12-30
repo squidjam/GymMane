@@ -25,7 +25,7 @@ import '../screens/onboarding_screen.dart';
 import '../screens/places_screen.dart';
 import '../screens/period_date_screen.dart';
 import '../screens/plan_import_sheet.dart';
-import '../screens/progress_screen.dart';
+import '../screens/progress_screen.dart' show ProgressScreen;
 import '../screens/recovery_screen.dart';
 import '../screens/routes_screen.dart';
 import '../screens/routine_edit_screen.dart';
@@ -90,7 +90,14 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver, Single
     'tools-detail',
     'health',
     'nutrition',
+    'recovery',
+    'routes',
+    'routine-edit',
   };
+
+  static const _toTheEdge = {'history', 'awards', 'moments', 'workout', 'passes'};
+
+  static bool _reachesEdge(String route) => _toTheEdge.contains(route) || route.startsWith('preferences');
 
   static const _pillSpace = 68.0;
   static const _firstAwardWait = Duration(milliseconds: 4000);
@@ -155,6 +162,7 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver, Single
   }
 
   void _openFromWidget(String route) {
+    if (mounted && !fit.isSessionActive) Navigator.of(context).popUntil((r) => r.isFirst);
     if (route == 'nfc/today' || route == 'today') {
       if (mounted) openTodayFromTag(context, tag: route != 'today');
       return;
@@ -170,7 +178,9 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver, Single
       return;
     }
     if (!mounted || !fit.onboarded || fit.isSessionActive) return;
-    if (route == 'play') {
+    if (route == 'steps') {
+      unawaited(fit.refreshSteps().then((_) => fit.allowLiveSteps()));
+    } else if (route == 'play') {
       playWorkout(context);
     } else if (route == 'nutrition' && fit.route != 'nutrition') {
       fit.goNutrition();
@@ -275,14 +285,24 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver, Single
   }
 
   bool _onScroll(ScrollNotification n) {
-    if (n.depth != 0 || n.metrics.axis != Axis.vertical) return false;
-    final y = n.metrics.pixels;
+    if (n.depth == 0) _collapseAt(n.metrics);
+    return false;
+  }
+
+  bool _onMetrics(ScrollMetricsNotification n) {
+    final route = n.context.findAncestorWidgetOfExactType<_DesktopPage>()?.route;
+    if (n.depth == 0 && route == fit.route) _collapseAt(n.metrics);
+    return false;
+  }
+
+  void _collapseAt(ScrollMetrics m) {
+    if (m.axis != Axis.vertical) return;
+    final y = m.pixels;
     final next = y > 44 ? true : (y < 16 ? false : _collapsed);
     if (next != _collapsed) {
       _collapsed = next;
       next ? _collapse.forward() : _collapse.reverse();
     }
-    return false;
   }
 
   void _fitChanged() {
@@ -447,6 +467,7 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver, Single
     if (state == AppLifecycleState.resumed) {
       AutoBackup.instance.onBack();
       fit.rollNutritionDay();
+      fit.syncTrainReminder();
       NutritionWidgets.takePending();
       SupplementReminder.instance.takePending();
       fit.refreshAlarmPermission();
@@ -467,6 +488,7 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver, Single
         }
         final wide = DesktopScope.wideFor(MediaQuery.sizeOf(context).width);
         final parked = fit.sessionParked && fit.showNav && !wide;
+        final footer = 128 + MediaQuery.viewPaddingOf(context).bottom + (parked ? _pillSpace : 0);
 
         return PopScope(
           canPop: false,
@@ -484,12 +506,16 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver, Single
               fit.saveAndExit();
               return;
             }
+            if (fit.route == 'note-edit') {
+              await leaveNoteEditor(context);
+              return;
+            }
             if (!fit.handleBack()) await SystemNavigator.pop();
           },
           child: AnnotatedRegion<SystemUiOverlayStyle>(
             value: fit.dark ? _overlayDark : _overlayLight,
             child: ColoredBox(
-              color: fit.dark ? const Color(0xFF16161A) : const Color(0xFF3A3A3E),
+              color: fit.dark ? const Color(0xFF16161A) : const Color(0xFF3B342D),
               child: ValueListenableBuilder<double>(
                 valueListenable: sheetRecede,
                 child: RepaintBoundary(
@@ -518,7 +544,8 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver, Single
                                     padding: EdgeInsetsDirectional.only(
                                       start: wide ? DesktopScope.sidebarWidth : 0,
                                       bottom:
-                                          (MediaQuery.viewInsetsOf(context).bottom > 0
+                                          (MediaQuery.viewInsetsOf(context).bottom > 0 ||
+                                                  _reachesEdge(fit.route)
                                               ? 0
                                               : MediaQuery.viewPaddingOf(context).bottom) +
                                           (parked ? _pillSpace : 0),
@@ -527,7 +554,10 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver, Single
                                       wide: wide,
                                       child: NotificationListener<ScrollNotification>(
                                         onNotification: _onScroll,
-                                        child: RepaintBoundary(child: _animatedScreen()),
+                                        child: NotificationListener<ScrollMetricsNotification>(
+                                          onNotification: _onMetrics,
+                                          child: RepaintBoundary(child: _animatedScreen()),
+                                        ),
                                       ),
                                     ),
                                   ),
@@ -557,11 +587,15 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver, Single
                             left: 0,
                             right: 0,
                             bottom: 0,
-                            child: EdgeBlur(
-                              top: false,
-                              height:
-                                  128 + MediaQuery.viewPaddingOf(context).bottom + (parked ? _pillSpace : 0),
-                            ),
+                            height: footer,
+                            child: const EdgeShade(top: false),
+                          ),
+                        if (fit.showNav && !wide)
+                          Positioned(
+                            left: 0,
+                            right: 0,
+                            bottom: 0,
+                            child: EdgeBlur(top: false, height: footer, shade: 0, shared: true),
                           ),
                         if (!wide)
                           Positioned.fill(
@@ -672,7 +706,7 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver, Single
                           painter: _Corners(
                             scale: 1 - 0.08 * p,
                             radius: 32 * p,
-                            color: fit.dark ? const Color(0xFF16161A) : const Color(0xFF3A3A3E),
+                            color: fit.dark ? const Color(0xFF16161A) : const Color(0xFF3B342D),
                           ),
                         ),
                       ),
@@ -693,6 +727,7 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver, Single
     body: t.discardBody,
     cancelLabel: t.keepTraining,
     confirmLabel: t.discard,
+    danger: true,
   );
 
   Widget _animatedScreen() {
@@ -764,6 +799,7 @@ class _AppShellState extends State<AppShell> with WidgetsBindingObserver, Single
     'health' => t.healthTitle,
     'nutrition' => t.nutrition,
     'period' => t.periodLogTitle,
+    'routine-edit' => fit.activeRoutine?.name,
     'recovery' => t.recoveryTitle,
     'routes' => t.routesBeta,
     _ when fit.route.startsWith('preferences/') => SettingsScreen.sectionTitleOf(fit.route.substring(12)),
@@ -871,27 +907,7 @@ class _CollapsedBar extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final top = MediaQuery.viewPaddingOf(context).top;
-    final height = top + 88;
-    final bg = context.gc.bg;
-    final blur = Stack(
-      children: [
-        EdgeBlur(height: height, sigma: 14),
-        SizedBox(
-          height: height,
-          width: double.infinity,
-          child: DecoratedBox(
-            decoration: BoxDecoration(
-              gradient: LinearGradient(
-                begin: Alignment.topCenter,
-                end: Alignment.bottomCenter,
-                colors: [bg.withValues(alpha: 0.9), bg.withValues(alpha: 0.82), bg.withValues(alpha: 0)],
-                stops: [0, (top + 50) / height, 1],
-              ),
-            ),
-          ),
-        ),
-      ],
-    );
+    final blur = HeadVeil(inset: top, shared: true);
     return AnimatedBuilder(
       animation: progress,
       builder: (context, _) {
@@ -1055,13 +1071,13 @@ class _NavBar extends StatefulWidget {
 
 class _NavBarState extends State<_NavBar> {
   static const height = 68.0;
-  static const _iw = 58.0;
   static const _fabW = 48.0;
   static const _routes = ['home', 'progress', 'exercises', 'settings'];
 
   double? _dragX;
   int? _hover;
   int? _pressed;
+  double _iw = 58;
   double _slotW = 0;
   double _gap = 0;
 
@@ -1116,6 +1132,7 @@ class _NavBarState extends State<_NavBar> {
     return LayoutBuilder(
       builder: (context, c) {
         _slotW = c.maxWidth - 28;
+        _iw = ((_slotW - _fabW) / 4).clamp(24.0, 58.0);
         _gap = ((_slotW - 4 * _iw - _fabW) / 4).clamp(0.0, 40.0);
         final drag = _dragX;
 
@@ -1127,7 +1144,11 @@ class _NavBarState extends State<_NavBar> {
                 decoration: BoxDecoration(
                   borderRadius: BorderRadius.circular(h / 2),
                   boxShadow: [
-                    BoxShadow(color: const Color(0x66000000), blurRadius: 28, offset: const Offset(0, 10)),
+                    BoxShadow(
+                      color: fit.dark ? const Color(0x66000000) : const Color(0x2E5A4632),
+                      blurRadius: 28,
+                      offset: const Offset(0, 10),
+                    ),
                   ],
                 ),
                 child: GlassSurface(

@@ -161,6 +161,7 @@ class LiveWorkout {
     for (final id in ids) {
       _act(id);
     }
+    fit.persistNow();
   }
 
   static void _act(String id) {
@@ -190,12 +191,6 @@ class LiveWorkout {
 
   static Future<void> end() async {
     if (!_supported) return;
-    if (!onIOS) return _live.end();
-    _live.forget();
-    try {
-      await _channel.invokeMethod<void>('end');
-    } catch (e) {
-      debugPrint('LiveWorkout.end falló: $e');
-    }
+    await _live.end(onIOS ? () => _channel.invokeMethod<void>('end') : null);
   }
 }
